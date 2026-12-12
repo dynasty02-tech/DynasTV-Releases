@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.1.12",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.12/DynasTV-1.1.12.apk",
-  "sha256": "abff491c2562a7dd19ec63b27fafbe940f0a70bbcdedb348dd20bf764a109913",
-  "notes": "Paused player: episode subtitle (S1 · E4 — Name), a 2-line synopsis, quality and Sub/Dub pills, and an Ends at clock. Batch 6: one-tap Pair for Premiumize, AllDebrid, Debrid-Link and Trakt with a big code, QR, countdown and auto-connect; TorBox, Offcloud and EasyDebrid pair via key-page QR or phone paste page. JakedUp source stack in Settings > Sources (Torrentio, AnimeTosho, SubsPlease/Erai-raws, TokyoTosho, optional Orion) with debrid checks, Magnet badge and VPN prompt. Hentai: long-press menu, endless scroll, merged AniList catalog, Tag/Year/Studio filters. Browse and Movies long-press pickers; Movies gains Genre, Decade and Runtime filters, Surprise Me and Year • Runtime badges. My List is now Favorites, with saved items kept."
+  "versionCode": 15,
+  "versionName": "1.1.13",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.13/DynasTV-1.1.13.apk",
+  "sha256": "ad771da7a44cba0c35eb89ba57cc9e8768fb7c83176e694c87394b1e0acf543b",
+  "notes": "Batch 7: 3D Hentai mode (HentaiStream 3D plus Sukebei 3D via debrid or direct P2P with VPN prompt). Chapters on the scrub bar with a title toast; Up/Down on TV and buttons on phones jump between chapters. Continuous episode numbering (Ep 25 (S2E1)) with auto-next into the next season. Long-press pickers no longer pick on release. Direct IP / LAN Sync on port 8765 with PIN and peers replaces Shield Sync. Settings cleanup: Title Case, debrid only under Debrid Services, API Key button next to Pair, simpler key-page pairing, clearer Trakt status, My Stats in General and the menu, new Device dashboard. Manga layouts removed; Ambient Backdrop; Crunchyroll, Christmas / Winter, Halloween and New Year's Gold themes with Auto-Season; six Home layouts: Netflix, Netflix 2.0, Cinema Stage, Console Hub, Widescreen Stills, Card Deck. Grouped frosted menu rail. Faster update checks and a single-pass download checksum."
 }
