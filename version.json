@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.1.17",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.17/DynasTV-1.1.17.apk",
-  "sha256": "e0f98fe8388aaf68166d5f423993c82806f63f2865c789ab39d151c404673594",
-  "notes": "Batch 10: Colors vs. Scenes overhaul (Christmas Snowfall, Halloween Decor, New Year's Fireworks), 9 bespoke from-scratch Home layouts (merged Netflix, Grand Cinema Stage, Tactical Radar Sweep, upgraded Kepler Orbit & Waterfall, Manga Spread, Activity Cards, Trophy Showcase, Morphing Grid), Layout Animations toggle, 5 Anime Movies views without DVD cases, Genre Archive preview + capitalization/shadows, player buffering 0-100% progress bar, Continue Watching removal fix, Reset Filters fix, and long-press season name reveal."
+  "versionCode": 20,
+  "versionName": "1.1.18",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.18/DynasTV-1.1.18.apk",
+  "sha256": "dfc6e4789aef1a7c89219acdcbe97cc2350dfb3afc2e4bcaa0cc979540a49b5d",
+  "notes": "Anime Movies Watch Trailer option (action sheet + Showcase Split inline buttons, AniList trailers), single-movie detail treatment (no episodes list on single movies), Details button with full movie info, and app-wide back-navigation scroll + focused-item restoration."
 }
