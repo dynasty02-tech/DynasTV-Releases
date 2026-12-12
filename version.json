@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.1.8",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.8/DynasTV-1.1.8.apk",
-  "sha256": "43b35f81728e3dc0238106035f01cd6ad0324596bf5dffd1d191d716643cb81e",
-  "notes": "DynasTV 1.1.8: per-profile Premiumize sync, update download progress bar, profile management with 10 avatars, polished Settings screens, device auto-optimization, custom sources, exit confirmation, on-screen clock, navigation sounds, cache/network/performance, sync and reset, profile picker on launch, subtitle styling and offset, picture and aspect ratio, playback speed, skip intro/outro modes, Home row size and genre filter, three Manga layouts."
+  "versionCode": 11,
+  "versionName": "1.1.9",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.9/DynasTV-1.1.9.apk",
+  "sha256": "7290b3c017e14a59283e74a9a2537bdae357cb10c1d383f0942f61f895538ae0",
+  "notes": "DynasTV 1.1.9: new menu rail tabs (Search, Home, My List, Movies with anime movies only, Genres, Browse with filters, Settings, Profiles) and customizable rail order, VPN status dot, all linked debrid services offered per magnet, free in-app HentaiStream fallback, direct P2P magnet streaming with Magnet badge and smart VPN prompt (uncached magnets are never queued on a debrid cloud), 100% in-app Hentai section with search, sort, New Releases, Continue Watching and Favorites, bolder Manga layouts with bundled fonts, in-app updater install session, polished Settings and Setup Wizard, Watchlist / Continue Watching removal crash fix, profile click and Edit Profile Back fixes."
 }
