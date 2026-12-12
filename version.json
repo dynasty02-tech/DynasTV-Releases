@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.1.18",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.18/DynasTV-1.1.18.apk",
-  "sha256": "dfc6e4789aef1a7c89219acdcbe97cc2350dfb3afc2e4bcaa0cc979540a49b5d",
-  "notes": "Anime Movies Watch Trailer option (action sheet + Showcase Split inline buttons, AniList trailers), single-movie detail treatment (no episodes list on single movies), Details button with full movie info, and app-wide back-navigation scroll + focused-item restoration."
+  "versionCode": 21,
+  "versionName": "1.1.19",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.19/DynasTV-1.1.19.apk",
+  "sha256": "50fe4a00d82416e9556a18c2aca0d91918b3edf962bd1b8858c22183ac2e0f4f",
+  "notes": "App-wide layout continuity (Detail, Browse, Genres, Anime Movies, Hentai), 5-view switcher on Genres/Browse/Hentai, redesigned Art chip, sticky Genre header, richer Details (Franchise, Credits, Stats, Trailers) in long-press menu, Left Nav live Layout switcher + wrap-around + pinned VPN footer + transparent DynasTV logo, Waterfall removed, Netflix/Browse/Activity Cards navigation fixes, and Settings Display rename."
 }
