@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.1.16",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.16/DynasTV-1.1.16.apk",
-  "sha256": "f1290ed111500a750383377ed16f066d6ece23ec87fe7feba1bf15d56eb97723",
-  "notes": "Hotfix: fixes a crash on startup. The app's startup code could update the Downloads state before it was ready. All startup blocks in the app model now run after every property is set up."
+  "versionCode": 19,
+  "versionName": "1.1.17",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.17/DynasTV-1.1.17.apk",
+  "sha256": "e0f98fe8388aaf68166d5f423993c82806f63f2865c789ab39d151c404673594",
+  "notes": "Batch 10: Colors vs. Scenes overhaul (Christmas Snowfall, Halloween Decor, New Year's Fireworks), 9 bespoke from-scratch Home layouts (merged Netflix, Grand Cinema Stage, Tactical Radar Sweep, upgraded Kepler Orbit & Waterfall, Manga Spread, Activity Cards, Trophy Showcase, Morphing Grid), Layout Animations toggle, 5 Anime Movies views without DVD cases, Genre Archive preview + capitalization/shadows, player buffering 0-100% progress bar, Continue Watching removal fix, Reset Filters fix, and long-press season name reveal."
 }
