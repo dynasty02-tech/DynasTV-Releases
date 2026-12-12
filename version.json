@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.1.14",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.14/DynasTV-1.1.14.apk",
-  "sha256": "073ededd49a8638554c95ea3b0ad7fc412ca51945c479eb62d85eea7c0ccfd29",
-  "notes": "Batch 8: HENTAI / 3D HENTAI headers and a visual polish pass. 3D HENTAI is now its own hub with source pills (All, hstream.moe, Sukebei) and a clearer sort picker with Sort by Size. Sukebei Magnets has its own page with independent sorting (no Recently Uploaded, no Studio filter) and long-press Quick Actions. Every source shows a provider badge, plus a Cache filter (All / Cached / Not Cached). Magnets ask Open or Download; downloads show a progress screen and a Downloads manager (path, size, delete) in Settings > Storage. Polished Subbed / Dubbed picker and fixed false Dub labels; the player shows Sub/Dub only when both tracks exist and hides Subtitles when there are none. Loading stream / Buffering spinner, visible install progress after update download, Playback Speed and Player / Decoder in the paused menu. Browse filter pickers (Format, Status, Year, Genre, Studio, Audio) fixed, Hentai kept out of Browse, Posters / Fan Art toggle for Browse and Anime Movies with fixed movie artwork and DVD-case movie cards. Cinema Stage, Console Hub, Widescreen Stills and Card Deck Home layouts redesigned with subtle motion. Settings reorganised across General, Playback, Device, Storage and Update."
+  "versionCode": 17,
+  "versionName": "1.1.15",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.15/DynasTV-1.1.15.apk",
+  "sha256": "6ada18a74a5d94c42b1df238eafa35e09f66de8d3d2292457d53959d16b5b348",
+  "notes": "Batch 9: four new Home layouts built from scratch, each with its own look and motion. Radar Sweep puts titles on a ring with a rotating sweep beam that lights up the focused title, plus a central radar panel with Play / Details. Kepler Orbit sets titles on elliptical orbits around a central showcase, with depth scaling and smooth orbit turns. Waterfall is a vertical staggered masonry cascade with focus lift and flowing accent lines. Morphing Grid reshapes its columns, card shape and spacing to match the selected genre or section, with animated transitions. All four work with the TV remote and touch, have their own Settings previews, and stay still when animations are off."
 }
