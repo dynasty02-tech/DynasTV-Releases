@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.1.11",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.11/DynasTV-1.1.11.apk",
-  "sha256": "6418bfce8d3de3dc8dfb2195714338c4b4031ef54a31a6cfabcd319fad30b055",
-  "notes": "Batch 5 - Phone fixes: Settings labels stack above controls and Settings drills down in portrait; the menu drawer scrolls with compact rows clear of the status bar; Profiles uses equal round-avatar tiles, a readable PIN Save button and tap/long-press wording. VPN indicator now reads VPN Activated / VPN Deactivated. Movies tab gains Search and Popular / Top Rated / Newest / A-Z sorting. Debrid-Link links by on-screen code + QR like AllDebrid; other services get a QR to their API key page. Hentai posters match the active theme and standard size, search starts collapsed, sorting is reliable, and All / Uncensored / Censored filters with an UNCENSORED badge."
+  "versionCode": 14,
+  "versionName": "1.1.12",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.12/DynasTV-1.1.12.apk",
+  "sha256": "abff491c2562a7dd19ec63b27fafbe940f0a70bbcdedb348dd20bf764a109913",
+  "notes": "Paused player: episode subtitle (S1 · E4 — Name), a 2-line synopsis, quality and Sub/Dub pills, and an Ends at clock. Batch 6: one-tap Pair for Premiumize, AllDebrid, Debrid-Link and Trakt with a big code, QR, countdown and auto-connect; TorBox, Offcloud and EasyDebrid pair via key-page QR or phone paste page. JakedUp source stack in Settings > Sources (Torrentio, AnimeTosho, SubsPlease/Erai-raws, TokyoTosho, optional Orion) with debrid checks, Magnet badge and VPN prompt. Hentai: long-press menu, endless scroll, merged AniList catalog, Tag/Year/Studio filters. Browse and Movies long-press pickers; Movies gains Genre, Decade and Runtime filters, Surprise Me and Year • Runtime badges. My List is now Favorites, with saved items kept."
 }
