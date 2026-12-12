@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.9",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.9/DynasTV-1.1.9.apk",
-  "sha256": "7290b3c017e14a59283e74a9a2537bdae357cb10c1d383f0942f61f895538ae0",
-  "notes": "DynasTV 1.1.9: new menu rail tabs (Search, Home, My List, Movies with anime movies only, Genres, Browse with filters, Settings, Profiles) and customizable rail order, VPN status dot, all linked debrid services offered per magnet, free in-app HentaiStream fallback, direct P2P magnet streaming with Magnet badge and smart VPN prompt (uncached magnets are never queued on a debrid cloud), 100% in-app Hentai section with search, sort, New Releases, Continue Watching and Favorites, bolder Manga layouts with bundled fonts, in-app updater install session, polished Settings and Setup Wizard, Watchlist / Continue Watching removal crash fix, profile click and Edit Profile Back fixes."
+  "versionCode": 12,
+  "versionName": "1.1.10",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.10/DynasTV-1.1.10.apk",
+  "sha256": "c1f2a1a33101179ef066c1678860344d641cd363129b9c879259fe972223c357",
+  "notes": "Batch 4 - Mobile portrait & touch: phones/tablets rotate freely (TVs stay locked landscape with the D-pad rail); swipe-from-left drawer with a menu button and VPN dot; touch player with tap controls, double-tap -10s/+10s, edge swipes for brightness and volume, rotate, touch lock and Picture-in-Picture; 2-3 column portrait grids; stacked portrait Detail page; focus rings hidden while touching; Search keyboard and clear button; safe-area insets."
 }
