@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.10",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.10/DynasTV-1.1.10.apk",
-  "sha256": "c1f2a1a33101179ef066c1678860344d641cd363129b9c879259fe972223c357",
-  "notes": "Batch 4 - Mobile portrait & touch: phones/tablets rotate freely (TVs stay locked landscape with the D-pad rail); swipe-from-left drawer with a menu button and VPN dot; touch player with tap controls, double-tap -10s/+10s, edge swipes for brightness and volume, rotate, touch lock and Picture-in-Picture; 2-3 column portrait grids; stacked portrait Detail page; focus rings hidden while touching; Search keyboard and clear button; safe-area insets."
+  "versionCode": 13,
+  "versionName": "1.1.11",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.11/DynasTV-1.1.11.apk",
+  "sha256": "6418bfce8d3de3dc8dfb2195714338c4b4031ef54a31a6cfabcd319fad30b055",
+  "notes": "Batch 5 - Phone fixes: Settings labels stack above controls and Settings drills down in portrait; the menu drawer scrolls with compact rows clear of the status bar; Profiles uses equal round-avatar tiles, a readable PIN Save button and tap/long-press wording. VPN indicator now reads VPN Activated / VPN Deactivated. Movies tab gains Search and Popular / Top Rated / Newest / A-Z sorting. Debrid-Link links by on-screen code + QR like AllDebrid; other services get a QR to their API key page. Hentai posters match the active theme and standard size, search starts collapsed, sorting is reliable, and All / Uncensored / Censored filters with an UNCENSORED badge."
 }
