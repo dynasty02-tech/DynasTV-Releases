@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.1.15",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.15/DynasTV-1.1.15.apk",
-  "sha256": "6ada18a74a5d94c42b1df238eafa35e09f66de8d3d2292457d53959d16b5b348",
-  "notes": "Batch 9: four new Home layouts built from scratch, each with its own look and motion. Radar Sweep puts titles on a ring with a rotating sweep beam that lights up the focused title, plus a central radar panel with Play / Details. Kepler Orbit sets titles on elliptical orbits around a central showcase, with depth scaling and smooth orbit turns. Waterfall is a vertical staggered masonry cascade with focus lift and flowing accent lines. Morphing Grid reshapes its columns, card shape and spacing to match the selected genre or section, with animated transitions. All four work with the TV remote and touch, have their own Settings previews, and stay still when animations are off."
+  "versionCode": 18,
+  "versionName": "1.1.16",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.16/DynasTV-1.1.16.apk",
+  "sha256": "f1290ed111500a750383377ed16f066d6ece23ec87fe7feba1bf15d56eb97723",
+  "notes": "Hotfix: fixes a crash on startup. The app's startup code could update the Downloads state before it was ready. All startup blocks in the app model now run after every property is set up."
 }
