@@ -1,0 +1,7 @@
+{
+  "versionCode": 8,
+  "versionName": "1.1.6",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.6/DynasTV-1.1.6.apk",
+  "sha256": "93763d398c59529927af90e5891356f841d5fdd2beef18f30e0ee35d4bf5384b",
+  "notes": "DynasTV 1.1.6: editable Update manifest URL on TV remotes (keyboard, Save/Cancel/Reset), default update source, polished screen titles."
+}
