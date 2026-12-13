@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.1.20",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.20/DynasTV-1.1.20.apk",
-  "sha256": "870a9b41f7859c4272cc145306cf39f8ca293d82e166ff7b02dab1a1165616fc",
-  "notes": "Hentai renamed to Adult; Adult reworked into Netflix-style Streaming Hub pulling from all adult sources; clean Normal Select vs. Info-only Long-press Details (no episodes); Genre Archive List view drops locked hero banner; Trophy Showcase reworked for 1080p TV safe bounds; 20 Home categories + lazy pagination across Manga Spread & all 8 layouts; Layout switcher starts on active layout; app-wide Back-button D-pad focus fix."
+  "versionCode": 23,
+  "versionName": "1.1.21",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.21/DynasTV-1.1.21.apk",
+  "sha256": "8488744445a4ad4b15226ef97c6f29c76407ed63de63bc413e23a30a65e12517",
+  "notes": "LAN pairing now requires a one-time token; release builds fail fast without the release signing key; fallback secrets excluded from backup; VPN monitor stopped on clear and cancellable catalog/search loading; memoized Home shelves in Batch 8/9 layouts; 1080p TV polish for Adult hub first focus, safe-area padding and text size, plus Settings left TV padding."
 }
