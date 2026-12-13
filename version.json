@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.1.19",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.19/DynasTV-1.1.19.apk",
-  "sha256": "50fe4a00d82416e9556a18c2aca0d91918b3edf962bd1b8858c22183ac2e0f4f",
-  "notes": "App-wide layout continuity (Detail, Browse, Genres, Anime Movies, Hentai), 5-view switcher on Genres/Browse/Hentai, redesigned Art chip, sticky Genre header, richer Details (Franchise, Credits, Stats, Trailers) in long-press menu, Left Nav live Layout switcher + wrap-around + pinned VPN footer + transparent DynasTV logo, Waterfall removed, Netflix/Browse/Activity Cards navigation fixes, and Settings Display rename."
+  "versionCode": 22,
+  "versionName": "1.1.20",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.20/DynasTV-1.1.20.apk",
+  "sha256": "870a9b41f7859c4272cc145306cf39f8ca293d82e166ff7b02dab1a1165616fc",
+  "notes": "Hentai renamed to Adult; Adult reworked into Netflix-style Streaming Hub pulling from all adult sources; clean Normal Select vs. Info-only Long-press Details (no episodes); Genre Archive List view drops locked hero banner; Trophy Showcase reworked for 1080p TV safe bounds; 20 Home categories + lazy pagination across Manga Spread & all 8 layouts; Layout switcher starts on active layout; app-wide Back-button D-pad focus fix."
 }
