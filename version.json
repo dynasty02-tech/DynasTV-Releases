@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.1.21",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.21/DynasTV-1.1.21.apk",
-  "sha256": "8488744445a4ad4b15226ef97c6f29c76407ed63de63bc413e23a30a65e12517",
-  "notes": "LAN pairing now requires a one-time token; release builds fail fast without the release signing key; fallback secrets excluded from backup; VPN monitor stopped on clear and cancellable catalog/search loading; memoized Home shelves in Batch 8/9 layouts; 1080p TV polish for Adult hub first focus, safe-area padding and text size, plus Settings left TV padding."
+  "versionCode": 24,
+  "versionName": "1.1.22",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.22/DynasTV-1.1.22.apk",
+  "sha256": "961c7cf948569e4a7b690f913a0b597cdc8f11a90d766c7a91125ad95c5e95c2",
+  "notes": "5 new themes (Vice Dusk, Kyoto Sakura, Arctic Glass, Matcha Zen, VHS Amber), 4 new scenes (Rainy Tokyo, Sakura Breeze, Northern Lights, Summer Fireflies), 5 new bespoke Home layouts (Vinyl Crate, Arcade Cabinet, Gallery Wall, Cyber Terminal, Editorial Magazine); playback rebuffering fix; skip intro/outro visibility fix."
 }
