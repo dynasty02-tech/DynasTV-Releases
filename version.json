@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.1.22",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.22/DynasTV-1.1.22.apk",
-  "sha256": "961c7cf948569e4a7b690f913a0b597cdc8f11a90d766c7a91125ad95c5e95c2",
-  "notes": "5 new themes (Vice Dusk, Kyoto Sakura, Arctic Glass, Matcha Zen, VHS Amber), 4 new scenes (Rainy Tokyo, Sakura Breeze, Northern Lights, Summer Fireflies), 5 new bespoke Home layouts (Vinyl Crate, Arcade Cabinet, Gallery Wall, Cyber Terminal, Editorial Magazine); playback rebuffering fix; skip intro/outro visibility fix."
+  "versionCode": 25,
+  "versionName": "1.1.23",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.23/DynasTV-1.1.23.apk",
+  "sha256": "6596327afbceeda26f0e6a1b79e827fc3d0ab6d1f4d9b6b2320804ee4bd74d96",
+  "notes": "Removed 6 Home layouts (Cinema Stage, Radar Sweep, Kepler Orbit, Morphing Grid, Manga Spread, Trophy Showcase) with automatic fallback to Netflix; Editorial Magazine title bar focus/hover highlight and thicker selected tab underline."
 }
