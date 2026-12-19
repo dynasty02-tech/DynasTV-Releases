@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "1.1.23",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.23/DynasTV-1.1.23.apk",
-  "sha256": "6596327afbceeda26f0e6a1b79e827fc3d0ab6d1f4d9b6b2320804ee4bd74d96",
-  "notes": "Removed 6 Home layouts (Cinema Stage, Radar Sweep, Kepler Orbit, Morphing Grid, Manga Spread, Trophy Showcase) with automatic fallback to Netflix; Editorial Magazine title bar focus/hover highlight and thicker selected tab underline."
+  "versionCode": 26,
+  "versionName": "1.1.24",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.24/DynasTV-1.1.24.apk",
+  "sha256": "36c1f340d954eaada72829a7ba3ff959e9c89d167c1caac1056004e9751f282e",
+  "notes": "Intro/outro seekbar bands + AniSkip mixed-op/ed, MKV & MP4/QuickTime chapters (movies & episodes), scrubbing chapter pill, HDR-safe frosted skip/next pills, Detail/Player artwork glow, verified 4K/HDR/DV/SUB/DUB badges & quick-track bar, IMDb ratings, HDR pre-play prompt + tucked toggle, Movie press -> Detail with Play focused, silent long-press, Home long-press across all layouts, app-wide in-app voice-to-text mic fix, and cycling-chip long-press pickers."
 }
