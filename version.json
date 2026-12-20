@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.1.27",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.27/DynasTV-1.1.27.apk",
-  "sha256": "0b66356995fab040e883eab759c496965757e0c3c0650c0f66abb1511a02aee5",
-  "notes": "Account login & automatic cloud sync moved under Settings → Profiles (QR Google login on TV/Firestick, browser Google login on phones, and username/email sign-in)\nDedicated Live TV tab with Country → Channel guide, Media3 HLS/DASH, automatic failover, rolling 48h EPG, custom M3U/Xtream/API slots, and adult-channel toggle (hidden by default)\nSleek launch & sign-in update modal with inline download, SHA-256 verification, and Android 8+ install-permission support\nPortrait phone & Firestick multi-device layout polish and high-contrast D-pad focus illumination"
+  "versionCode": 30,
+  "versionName": "1.1.28",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.28/DynasTV-1.1.28.apk",
+  "sha256": "f58aa7afc37a5739e0007d190f9eb9b05b81b89e677088cd90518812fcc2b71d",
+  "notes": "Live TV Concept 2 frosted slide-in program card with full-bleed video, cyan D-pad focus glow, category pills (All/Sports/Movies/News + gated Adult), Now-Playing progress bar, Up Next, and Quick Switch\nLive TV Now-Playing & Up-Next EPG program titles shown on channel cards and during playback (XMLTV display-name/normalized matching + Xtream short EPG)\nSettings → Accounts reorganized with DynasTV Account Login at the top and TMDB, Trakt, MyAnimeList & AniList tucked into one compact collapsible Connected Services & Metadata section"
 }
