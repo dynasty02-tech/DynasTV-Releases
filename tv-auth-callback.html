@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <title>DynasTV Sign-In</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+      background: radial-gradient(circle at top, #18233a 0%, #090d16 65%); color:#f3f6ff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding:24px; box-sizing:border-box; }
+    .card { max-width:420px; width:100%; background:rgba(17,24,39,0.88); border:1px solid rgba(148,163,184,0.22);
+      border-radius:20px; padding:28px 24px; text-align:center; box-shadow:0 24px 60px rgba(0,0,0,0.45); }
+    .pill { display:inline-block; padding:4px 12px; border-radius:999px; font-size:12px; letter-spacing:0.08em;
+      text-transform:uppercase; font-weight:700; background:rgba(56,189,248,0.16); color:#7dd3fc; margin-bottom:14px; }
+    h1 { margin:0 0 10px; font-size:22px; font-weight:700; }
+    p { margin:0; color:#cbd5e1; line-height:1.5; font-size:15px; }
+    .ok { color:#86efac; } .err { color:#fca5a5; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="pill">DynasTV</div>
+    <h1 id="heading">Completing TV Sign-In</h1>
+    <p id="status">Finishing sign-in on your TV…</p>
+  </div>
+  <script>
+    (async () => {
+      const COMPLETE = "https://kvgxkvxrhkvxkdjrsqob.supabase.co/functions/v1/tv-auth/complete";
+      const el = document.getElementById("status");
+      const h = document.getElementById("heading");
+      const fail = (msg) => { h.textContent = "Sign-in failed"; el.className = "err"; el.textContent = msg; };
+      const query = new URLSearchParams(window.location.search);
+      const hash = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+      const userCode = (query.get("code") || "").trim().toUpperCase();
+      const err = hash.get("error_description") || query.get("error_description") || hash.get("error") || query.get("error");
+      const accessToken = hash.get("access_token");
+      const refreshToken = hash.get("refresh_token");
+      history.replaceState(null, "", window.location.pathname);
+      if (err) return fail("Google sign-in was cancelled or failed: " + err);
+      if (!userCode) return fail("Missing TV code. Please scan the QR code on your TV again.");
+      if (!accessToken || !refreshToken) return fail("Missing sign-in tokens. Please scan the QR code on your TV again.");
+      try {
+        const res = await fetch(COMPLETE, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ user_code: userCode, access_token: accessToken, refresh_token: refreshToken })
+        });
+        const payload = await res.json().catch(() => ({}));
+        if (!res.ok || !payload.ok) return fail(payload.error || "Could not complete TV sign-in. Please retry on your TV.");
+        h.textContent = "You're signed in";
+        el.className = "ok";
+        el.textContent = "Signed in as " + (payload.email || "your Google account") + ". You can look back at your TV now.";
+      } catch (e) {
+        fail("Network error completing sign-in. Please try again.");
+      }
+    })();
+  </script>
+</body>
+</html>
