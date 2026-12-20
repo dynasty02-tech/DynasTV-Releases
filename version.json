@@ -3,8 +3,5 @@
   "versionName": "1.1.27",
   "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.27/DynasTV-1.1.27.apk",
   "sha256": "0b66356995fab040e883eab759c496965757e0c3c0650c0f66abb1511a02aee5",
-  "notes": "Account login & automatic cloud sync moved under Settings → Profiles (QR Google login on TV/Firestick, browser Google login on phones, and username/email sign-in)
-Dedicated Live TV tab with Country → Channel guide, Media3 HLS/DASH, automatic failover, rolling 48h EPG, custom M3U/Xtream/API slots, and adult-channel toggle (hidden by default)
-Sleek launch & sign-in update modal with inline download, SHA-256 verification, and Android 8+ install-permission support
-Portrait phone & Firestick multi-device layout polish and high-contrast D-pad focus illumination"
+  "notes": "Account login & automatic cloud sync moved under Settings → Profiles (QR Google login on TV/Firestick, browser Google login on phones, and username/email sign-in)\nDedicated Live TV tab with Country → Channel guide, Media3 HLS/DASH, automatic failover, rolling 48h EPG, custom M3U/Xtream/API slots, and adult-channel toggle (hidden by default)\nSleek launch & sign-in update modal with inline download, SHA-256 verification, and Android 8+ install-permission support\nPortrait phone & Firestick multi-device layout polish and high-contrast D-pad focus illumination"
 }
