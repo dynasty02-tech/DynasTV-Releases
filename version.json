@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.1.30",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.30/DynasTV-1.1.30.apk",
-  "sha256": "0eb701903aa0487d4fbff6d7e5364e5a32ec516c12ba267f87fe23da5f5d4103",
-  "notes": "Unified Live TV Smart Search bar with one working dedicated Mic button (SpeechRecognizer + RecognizerIntent fallback, no auto-keyboard pop-up on D-pad focus)\nNatural-language Smart Search filler stripping + live free ESPN public sports scoreboard broadcast network matching (NBA, NCAAM, NCAAW, NFL, MLB, NHL, EPL, UFC) with strict relevance cutoff\nTV Guide searchable country picker modal with United States always pinned first at the top\nAdult tab country-filter bug fixed (all opt-in adult channels now appear in the Adult tab regardless of selected country, excluded from regular country counts, strictly isolated)\nRequired first-launch DynasTV Sign-In / Create Account gate (Google QR + Email/Password) with clean sign-out return via Settings -> Accounts"
+  "versionCode": 33,
+  "versionName": "1.1.31",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.31/DynasTV-1.1.31.apk",
+  "sha256": "3c70733ac4e43364f9b2bfa83a28db82c7885fed8de91f0701a2dcd67fcd8b65",
+  "notes": "Animated DynasTV logo splash transitioning straight into the new Portal Pillars Home screen (ANIME, CINEMA, LIVE TV full-height glowing tiles with custom wallpapers)\nAuto-hiding left Main Menu rail with streamlined section order (Home, ANIME, CINEMA, LIVE TV, Settings, Accounts, Log Out) and Live TV top-bar cleanup\nSyncler-style CINEMA section (Movies, TV Shows, Genres Hub with softened warm Drama + Romance, dedicated per-genre detail screen, Cinema-only Browse, TMDB | Trakt | IMDb | SIMKL, Streaming Networks, and Random Episode)\nBy-Year filtering added across the entire Anime section while keeping all 13 existing Anime Home layouts intact\nUpgraded Settings -> Display into a 3-tab color-coded layout hub (Anime violet, Cinema warm gold, Live TV cyan)\nMirroring Mode & Playback Handoff via dynastv-sync (Accounts -> Mirror Across Devices with connected device management + Video Player Send to TV at exact timestamp)\nRedesigned dark-OLED frosted-glass In-App Update screen with version transition pill, What's New cards, and animated glowing progress bar"
 }
