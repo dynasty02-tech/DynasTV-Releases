@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "1.1.33",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.33/DynasTV-1.1.33.apk",
-  "sha256": "7f3193c0cd0c712e51ad18dddc9033eb679624b37ca5d529183d7c36369bf595",
-  "notes": "DynasTV v1.1.33: Uniform 4-card PIN-gated Hentai hub under ANIME (HentaiStream, AniList 18+ direct-stream only, HentaiHaven, hanime.tv) with 3-level Back navigation, filter-by-source, strict prohibited-tag filtering, complete Sukebei 3D & magnet removal, plus 3 new verified Adult IPTV/VOD playlists in Live TV."
+  "versionCode": 36,
+  "versionName": "1.1.34",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.34/DynasTV-1.1.34.apk",
+  "sha256": "09f64e272e02753a2971b857c145766821943cfc7d2bae886008b3f78ff1a053",
+  "notes": "DynasTV v1.1.34: Main Menu animated hover previews & lightning focus border, fluid animated launch splash, unified blended headers with clickable logo-as-Home & upper-right Movies/TV toggles, snappy transparent fold-out drawer, 12 scrollable Anime categories (20+ deep rows), full-bleed Detail & Genre Cinema parity, longer synopses, Browse Cinema & search focus fixes, compact Live TV category bar, polished QR Debrid onboarding, hidden theme toggle, and restricted watch-history isolation."
 }
