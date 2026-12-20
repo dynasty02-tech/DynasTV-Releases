@@ -1,7 +1,10 @@
 {
-  "versionCode": 28,
-  "versionName": "1.1.26",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.26/DynasTV-1.1.26.apk",
-  "sha256": "33d4a63d8a8cb1657c13e1c496ceeea38051665cc6381183b9b2a1489e12f46d",
-  "notes": "Sync v2 with always-on Supabase Cloud Auto-Sync (100% anime watchlist, custom statuses, watched episodes, resume timestamps, playback prefs, timestamp merging + delete tombstones, zero-knowledge AES-256-GCM opt-in account keys OFF by default, instant UI refresh with exact counts, plus 1-click LAN Nearby Devices backup)."
+  "versionCode": 29,
+  "versionName": "1.1.27",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.27/DynasTV-1.1.27.apk",
+  "sha256": "0b66356995fab040e883eab759c496965757e0c3c0650c0f66abb1511a02aee5",
+  "notes": "Account login & automatic cloud sync moved under Settings → Profiles (QR Google login on TV/Firestick, browser Google login on phones, and username/email sign-in)
+Dedicated Live TV tab with Country → Channel guide, Media3 HLS/DASH, automatic failover, rolling 48h EPG, custom M3U/Xtream/API slots, and adult-channel toggle (hidden by default)
+Sleek launch & sign-in update modal with inline download, SHA-256 verification, and Android 8+ install-permission support
+Portrait phone & Firestick multi-device layout polish and high-contrast D-pad focus illumination"
 }
