@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.1.25",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.25/DynasTV-1.1.25.apk",
-  "sha256": "2ee3fb7eaea0612b49cbe91216a9fe8b5465738439c3b03701c66498d4d38921",
-  "notes": "App-wide keyboard auto-popup fix (opens only on explicit OK/Select), Sync -> Add Peer Back/Save fix (Back dismisses keyboard instead of exiting dialog), smoother trap-free Sync keeping the current look, opt-in two-way Nearby Devices LAN discovery with 1-click Connect/Pull (no silent auto-sync), and optional Include debrid & account keys toggle (OFF by default)."
+  "versionCode": 28,
+  "versionName": "1.1.26",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.26/DynasTV-1.1.26.apk",
+  "sha256": "33d4a63d8a8cb1657c13e1c496ceeea38051665cc6381183b9b2a1489e12f46d",
+  "notes": "Sync v2 with always-on Supabase Cloud Auto-Sync (100% anime watchlist, custom statuses, watched episodes, resume timestamps, playback prefs, timestamp merging + delete tombstones, zero-knowledge AES-256-GCM opt-in account keys OFF by default, instant UI refresh with exact counts, plus 1-click LAN Nearby Devices backup)."
 }
