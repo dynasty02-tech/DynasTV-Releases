@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.1.28",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.28/DynasTV-1.1.28.apk",
-  "sha256": "f58aa7afc37a5739e0007d190f9eb9b05b81b89e677088cd90518812fcc2b71d",
-  "notes": "Live TV Concept 2 frosted slide-in program card with full-bleed video, cyan D-pad focus glow, category pills (All/Sports/Movies/News + gated Adult), Now-Playing progress bar, Up Next, and Quick Switch\nLive TV Now-Playing & Up-Next EPG program titles shown on channel cards and during playback (XMLTV display-name/normalized matching + Xtream short EPG)\nSettings → Accounts reorganized with DynasTV Account Login at the top and TMDB, Trakt, MyAnimeList & AniList tucked into one compact collapsible Connected Services & Metadata section"
+  "versionCode": 31,
+  "versionName": "1.1.29",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.29/DynasTV-1.1.29.apk",
+  "sha256": "43e24764091cfa9e35984d7521c537d4d153e4740fff89f5dde805bacb7e6a26",
+  "notes": "Live TV Voice & Smart Event Search with native RecognizerIntent + TextToSpeech spoken talk-back, quality ranking (4K/FHD/60fps/HD/SD), bounded reachability probe, auto-tune #1, and one-click backup feeds\nFull-screen per-country cable-style TV Guide (next to Refresh) with in-header country selector, time-window navigation, and Firestick-safe lazy rendering\nDedicated Settings -> Themes section with 3 new Live-TV themes (Broadcast Night, Stadium Gold, Cinema Slate) while keeping the default Crunchyroll theme and all 13 Home layouts untouched\nUnified Built-In Sources toggle in Live TV Settings, strict Live TV Adult category isolation (Adult Swim/Young Adult/Adult Contemporary fixed, Adult pill last with crimson/rose accent, opt-in verified adult M3U playlists)\nMy Stats moved from main menu rail into Settings -> Profiles, and Last Update Notes card added right under Check for Updates (Scheduled checks UI row removed)"
 }
