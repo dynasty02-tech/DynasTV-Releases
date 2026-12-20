@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.1.24",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.24/DynasTV-1.1.24.apk",
-  "sha256": "36c1f340d954eaada72829a7ba3ff959e9c89d167c1caac1056004e9751f282e",
-  "notes": "Intro/outro seekbar bands + AniSkip mixed-op/ed, MKV & MP4/QuickTime chapters (movies & episodes), scrubbing chapter pill, HDR-safe frosted skip/next pills, Detail/Player artwork glow, verified 4K/HDR/DV/SUB/DUB badges & quick-track bar, IMDb ratings, HDR pre-play prompt + tucked toggle, Movie press -> Detail with Play focused, silent long-press, Home long-press across all layouts, app-wide in-app voice-to-text mic fix, and cycling-chip long-press pickers."
+  "versionCode": 27,
+  "versionName": "1.1.25",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.25/DynasTV-1.1.25.apk",
+  "sha256": "2ee3fb7eaea0612b49cbe91216a9fe8b5465738439c3b03701c66498d4d38921",
+  "notes": "App-wide keyboard auto-popup fix (opens only on explicit OK/Select), Sync -> Add Peer Back/Save fix (Back dismisses keyboard instead of exiting dialog), smoother trap-free Sync keeping the current look, opt-in two-way Nearby Devices LAN discovery with 1-click Connect/Pull (no silent auto-sync), and optional Include debrid & account keys toggle (OFF by default)."
 }
