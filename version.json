@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "1.1.38",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.38/DynasTV-1.1.38.apk",
-  "sha256": "4f2cfa282632553eaef23edf3513e5605a7aa6376049983e2881f3224e808bb3",
-  "notes": "DynasTV v1.1.38: Main Menu exact frame-0 stills with smooth video crossfade; full-bleed looping sign-in video behind a translucent frosted-glass overlay with seamless intro crossfade; full-bleed Cinema Movies & TV Shows backdrop with safe padding, single streamlined sort bar, and continuous right-scroll pagination (20+); redesigned Movies & TV Shows Genre screens with bold category-matched TV typography and zero subtitles; dark obsidian frosted-glass Log Out, Exit, and confirmation dialogs; Channel Grid retired with 3 visually independent Live TV start screen layouts (Cinema Live Hero, TiviMate Compact, Sports & Broadcast Wall); Settings & source menu cleanup."
+  "versionCode": 41,
+  "versionName": "1.1.39",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.39/DynasTV-1.1.39.apk",
+  "sha256": "079b96252a437b4417312cd86da4962041c3903f641e753be4d7fc472480fbb6",
+  "notes": "DynasTV v1.1.39: Main Menu hover-reveal rework with crisp hero stills and smooth hover-only video loops; unmuted Sign-In and intro playback with seamless ~500ms music crossfade; streamlined Live TV start layouts (Two-Pane Classic & TiviMate Compact) with easy top-right country selection; reliable TV Guide routing from every layout and live playback with top-bar country switching, channel search, and current-channel focus; PIN-gated library navigation & playback improvements."
 }
