@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "1.1.40",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.40/DynasTV-1.1.40.apk",
-  "sha256": "91ec182b6bce2df4b7c59ce7aca805b969c34b4cc3884c5b09ae16c022f3715e",
-  "notes": "DynasTV v1.1.40: Dedicated theme-blended top switcher space across all Anime and Cinema themes; clean Anime Series spacing kept separate from Anime Movies; larger 3x5 Anime Movies poster grid; new exact Year picker replacing Decades; instant Main Menu initial-focus & return-home playback; smooth Home screen slide/compress when opening the left menu; Settings right-pane top-alignment fix; PIN-gated library scrolling performance & stability improvements."
+  "versionCode": 43,
+  "versionName": "1.1.41",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.41/DynasTV-1.1.41.apk",
+  "sha256": "274eb6e43ed865fdfa688912a9127b66ca322effcec31f583dd4b68f434c8362",
+  "notes": "DynasTV v1.1.41: Full mobile portrait mode with seamless rotation, safe-area insets, larger touch targets, player touch gestures (double-tap 10s skip, brightness/volume edge swipes, pinch fit/fill) and Picture-in-Picture; cleaner mobile navigation and Settings cog long-press layout switcher on touch and D-pad; 6 new visually independent layouts across Anime (Shonen Arcade, Kyoto Lantern), Cinema (Velvet Marquee, Director Reel), and Live TV (Broadcast Deck, Channel Mosaic), Classic layout naming, and unified Display dropdowns; Cinema trailer placement, interactive Top Cast bios/filmography, and Anime IMDb badges; updated in-app DynasTV Plans & Pricing in Account and side menu; QR onboarding for all debrid providers with TorBox Recommended badge; unlimited 20 + Load More 10 pagination; PIN-gated library improvements, faster media artwork loading, and app-wide verified stream resolution with automatic fallback."
 }
