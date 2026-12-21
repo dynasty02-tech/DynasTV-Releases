@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "1.1.42",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.42/DynasTV-1.1.42.apk",
-  "sha256": "11baeaa83cacdd713f5018fbf3773ea964a401ba3b222f18925c6997c13c6012",
-  "notes": "DynasTV v1.1.42: Smart Channel Deck as the new default two-pane Live TV layout with quick filters, country flags, and spotlight preview; automatic endless scrolling app-wide; Start from Beginning alongside Resume across the app; Continue Watching D-pad & touch navigation fix; bounded left-rail focus pills and app-wide focus selector indicators; Cinema top-header clipping fix and richer Genres landing cards; percentage-free Live TV buffering bar; QR-only branded Google sign-in and streamlined onboarding (Debrid, VPN, Welcome); Settings D-pad focus memory, unified streaming sources card with single Pair buttons and public HTTPS QR links, identical visual layout preview galleries across Anime/Cinema/Live TV, polished Themes color picker, and Manage Plan rail fix; PIN-gated Live TV source cleanup, off-by-default P2P & PIN-gated opt-in safeguards, in-app Legal Policies, affiliate disclosures, and self-serve account deletion."
+  "versionCode": 45,
+  "versionName": "1.1.43",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.43/DynasTV-1.1.43.apk",
+  "sha256": "893dd869c321aa46fbb4126784933ed88eee794d4395cad3455ce98360f45f39",
+  "notes": "DynasTV v1.1.43: Fixed first-launch modal, Anime Detail, and Continue Watching D-pad focus traps; tightened left-rail and Settings menu focus pills; reworked Settings Playback, unified Themes, realistic Display layout previews, Accounts, Device, and Update with expandable What's New; streamlined Storage, removed My Stats, polished PIN-gated library cards, and cleaned up UI labels."
 }
