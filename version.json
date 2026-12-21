@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "1.1.37",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.37/DynasTV-1.1.37.apk",
-  "sha256": "4f8477fe1c042a90d3a3205033dd9f41d157828e788f9ce6e0bb3adaaaeedc20",
-  "notes": "DynasTV v1.1.37: Reworked dynamic Main Menu video previews, flush-left logo, 10s floating menu auto-hide, focus-reactive section titles, and pure-black launch into intro playback; unified Cinema sorting & quick filters, zero-jump D-pad focus across Cinema & Anime Movies, and redesigned Cinema Detail with More Details cast/credits, Recommendations, and bottom widescreen Trailer preview; smooth off-main-thread Live TV loading & EPG memoization, faster Anime Genres, unified content lock & Kid profile guards, PIN-gated library cleanup, and stability fixes."
+  "versionCode": 40,
+  "versionName": "1.1.38",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.38/DynasTV-1.1.38.apk",
+  "sha256": "4f2cfa282632553eaef23edf3513e5605a7aa6376049983e2881f3224e808bb3",
+  "notes": "DynasTV v1.1.38: Main Menu exact frame-0 stills with smooth video crossfade; full-bleed looping sign-in video behind a translucent frosted-glass overlay with seamless intro crossfade; full-bleed Cinema Movies & TV Shows backdrop with safe padding, single streamlined sort bar, and continuous right-scroll pagination (20+); redesigned Movies & TV Shows Genre screens with bold category-matched TV typography and zero subtitles; dark obsidian frosted-glass Log Out, Exit, and confirmation dialogs; Channel Grid retired with 3 visually independent Live TV start screen layouts (Cinema Live Hero, TiviMate Compact, Sports & Broadcast Wall); Settings & source menu cleanup."
 }
