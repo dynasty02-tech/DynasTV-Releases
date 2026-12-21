@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "1.1.36",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.36/DynasTV-1.1.36.apk",
-  "sha256": "57d6360abf87a723c36d091cd46fe53bf7ae09562519d58b5332efe8b7bf0139",
-  "notes": "DynasTV v1.1.36: 7-day free trial & 3-tier BYOS Cloud-Sync licensing with TV QR checkout, Subscription & Devices management, and built-in diagnostics; Phone-to-TV QR/6-digit pairing sign-in, seamless intro crossfade, and unified Continue Watching strip with restricted watch-history isolation; centered lightning-animated DynasTV logo Home button & restored Movies/TV rail entries; animated Live TV 0%-100% loader, session cache, Select Country picker polish, and playback Quick-Surf & Mini-Guide overlay; app-wide D-pad focus/scroll fixes, Genre filter & UI polish, and PIN-gated library cleanup."
+  "versionCode": 39,
+  "versionName": "1.1.37",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.37/DynasTV-1.1.37.apk",
+  "sha256": "4f8477fe1c042a90d3a3205033dd9f41d157828e788f9ce6e0bb3adaaaeedc20",
+  "notes": "DynasTV v1.1.37: Reworked dynamic Main Menu video previews, flush-left logo, 10s floating menu auto-hide, focus-reactive section titles, and pure-black launch into intro playback; unified Cinema sorting & quick filters, zero-jump D-pad focus across Cinema & Anime Movies, and redesigned Cinema Detail with More Details cast/credits, Recommendations, and bottom widescreen Trailer preview; smooth off-main-thread Live TV loading & EPG memoization, faster Anime Genres, unified content lock & Kid profile guards, PIN-gated library cleanup, and stability fixes."
 }
