@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "1.1.41",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.41/DynasTV-1.1.41.apk",
-  "sha256": "274eb6e43ed865fdfa688912a9127b66ca322effcec31f583dd4b68f434c8362",
-  "notes": "DynasTV v1.1.41: Full mobile portrait mode with seamless rotation, safe-area insets, larger touch targets, player touch gestures (double-tap 10s skip, brightness/volume edge swipes, pinch fit/fill) and Picture-in-Picture; cleaner mobile navigation and Settings cog long-press layout switcher on touch and D-pad; 6 new visually independent layouts across Anime (Shonen Arcade, Kyoto Lantern), Cinema (Velvet Marquee, Director Reel), and Live TV (Broadcast Deck, Channel Mosaic), Classic layout naming, and unified Display dropdowns; Cinema trailer placement, interactive Top Cast bios/filmography, and Anime IMDb badges; updated in-app DynasTV Plans & Pricing in Account and side menu; QR onboarding for all debrid providers with TorBox Recommended badge; unlimited 20 + Load More 10 pagination; PIN-gated library improvements, faster media artwork loading, and app-wide verified stream resolution with automatic fallback."
+  "versionCode": 44,
+  "versionName": "1.1.42",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.42/DynasTV-1.1.42.apk",
+  "sha256": "11baeaa83cacdd713f5018fbf3773ea964a401ba3b222f18925c6997c13c6012",
+  "notes": "DynasTV v1.1.42: Smart Channel Deck as the new default two-pane Live TV layout with quick filters, country flags, and spotlight preview; automatic endless scrolling app-wide; Start from Beginning alongside Resume across the app; Continue Watching D-pad & touch navigation fix; bounded left-rail focus pills and app-wide focus selector indicators; Cinema top-header clipping fix and richer Genres landing cards; percentage-free Live TV buffering bar; QR-only branded Google sign-in and streamlined onboarding (Debrid, VPN, Welcome); Settings D-pad focus memory, unified streaming sources card with single Pair buttons and public HTTPS QR links, identical visual layout preview galleries across Anime/Cinema/Live TV, polished Themes color picker, and Manage Plan rail fix; PIN-gated Live TV source cleanup, off-by-default P2P & PIN-gated opt-in safeguards, in-app Legal Policies, affiliate disclosures, and self-serve account deletion."
 }
