@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "1.1.34",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.34/DynasTV-1.1.34.apk",
-  "sha256": "09f64e272e02753a2971b857c145766821943cfc7d2bae886008b3f78ff1a053",
-  "notes": "DynasTV v1.1.34: Main Menu animated hover previews & lightning focus border, fluid animated launch splash, unified blended headers with clickable logo-as-Home & upper-right Movies/TV toggles, snappy transparent fold-out drawer, 12 scrollable Anime categories (20+ deep rows), full-bleed Detail & Genre Cinema parity, longer synopses, Browse Cinema & search focus fixes, compact Live TV category bar, polished QR Debrid onboarding, hidden theme toggle, and restricted watch-history isolation."
+  "versionCode": 37,
+  "versionName": "1.1.35",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.35/DynasTV-1.1.35.apk",
+  "sha256": "d1d036a65af26f317d933460b6042f268d1eebbf6b7daf76b17307d38f332fa0",
+  "notes": "DynasTV v1.1.35: Expanded full-bleed 3-card Main Menu with new IMAX Cinema backdrop & updated hover previews, darker gradient-fade fold-out rail with animated lightning DynasTV logo, Settings access across all layouts & detail screens, fluid full-bleed pages & Editorial layout polish, Anime Series rename, classic v1.1.33 Cinema & Anime Genre grids with PIN-gated genre filtering fix, first-login cinematic & cold-launch boot splash videos, app-wide mobile portrait polish, and cinematic Debrid onboarding with QR setup."
 }
