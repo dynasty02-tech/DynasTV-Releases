@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "1.1.39",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.39/DynasTV-1.1.39.apk",
-  "sha256": "079b96252a437b4417312cd86da4962041c3903f641e753be4d7fc472480fbb6",
-  "notes": "DynasTV v1.1.39: Main Menu hover-reveal rework with crisp hero stills and smooth hover-only video loops; unmuted Sign-In and intro playback with seamless ~500ms music crossfade; streamlined Live TV start layouts (Two-Pane Classic & TiviMate Compact) with easy top-right country selection; reliable TV Guide routing from every layout and live playback with top-bar country switching, channel search, and current-channel focus; PIN-gated library navigation & playback improvements."
+  "versionCode": 42,
+  "versionName": "1.1.40",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.40/DynasTV-1.1.40.apk",
+  "sha256": "91ec182b6bce2df4b7c59ce7aca805b969c34b4cc3884c5b09ae16c022f3715e",
+  "notes": "DynasTV v1.1.40: Dedicated theme-blended top switcher space across all Anime and Cinema themes; clean Anime Series spacing kept separate from Anime Movies; larger 3x5 Anime Movies poster grid; new exact Year picker replacing Decades; instant Main Menu initial-focus & return-home playback; smooth Home screen slide/compress when opening the left menu; Settings right-pane top-alignment fix; PIN-gated library scrolling performance & stability improvements."
 }
