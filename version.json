@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "1.1.43",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.43/DynasTV-1.1.43.apk",
-  "sha256": "893dd869c321aa46fbb4126784933ed88eee794d4395cad3455ce98360f45f39",
-  "notes": "DynasTV v1.1.43: Fixed first-launch modal, Anime Detail, and Continue Watching D-pad focus traps; tightened left-rail and Settings menu focus pills; reworked Settings Playback, unified Themes, realistic Display layout previews, Accounts, Device, and Update with expandable What's New; streamlined Storage, removed My Stats, polished PIN-gated library cards, and cleaned up UI labels."
+  "versionCode": 46,
+  "versionName": "1.1.44",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.44/DynasTV-1.1.44.apk",
+  "sha256": "e169e6efe5cb295f097ca6f57ad9312e29da4419ebc3fffb8f946a62b5095d93",
+  "notes": "DynasTV v1.1.44: Fixed the TV sign-in QR code so scanning opens the sign-in page reliably, and legal and policy documents now scroll smoothly with the TV remote Up and Down buttons."
 }
