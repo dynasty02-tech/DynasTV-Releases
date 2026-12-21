@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "1.1.35",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.35/DynasTV-1.1.35.apk",
-  "sha256": "d1d036a65af26f317d933460b6042f268d1eebbf6b7daf76b17307d38f332fa0",
-  "notes": "DynasTV v1.1.35: Expanded full-bleed 3-card Main Menu with new IMAX Cinema backdrop & updated hover previews, darker gradient-fade fold-out rail with animated lightning DynasTV logo, Settings access across all layouts & detail screens, fluid full-bleed pages & Editorial layout polish, Anime Series rename, classic v1.1.33 Cinema & Anime Genre grids with PIN-gated genre filtering fix, first-login cinematic & cold-launch boot splash videos, app-wide mobile portrait polish, and cinematic Debrid onboarding with QR setup."
+  "versionCode": 38,
+  "versionName": "1.1.36",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.36/DynasTV-1.1.36.apk",
+  "sha256": "57d6360abf87a723c36d091cd46fe53bf7ae09562519d58b5332efe8b7bf0139",
+  "notes": "DynasTV v1.1.36: 7-day free trial & 3-tier BYOS Cloud-Sync licensing with TV QR checkout, Subscription & Devices management, and built-in diagnostics; Phone-to-TV QR/6-digit pairing sign-in, seamless intro crossfade, and unified Continue Watching strip with restricted watch-history isolation; centered lightning-animated DynasTV logo Home button & restored Movies/TV rail entries; animated Live TV 0%-100% loader, session cache, Select Country picker polish, and playback Quick-Surf & Mini-Guide overlay; app-wide D-pad focus/scroll fixes, Genre filter & UI polish, and PIN-gated library cleanup."
 }
