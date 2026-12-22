@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "1.1.48",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.48/DynasTV-1.1.48.apk",
-  "sha256": "90aaf69e12d2fa73f197ce533b73e65ef63a003678becdafe641a4eeefe7641f",
-  "notes": "DynasTV v1.1.48: Settings navigation and VPN status improvements, refined Anime genre filtering, and annual add-on pass management with Admin Panel controls."
+  "versionCode": 51,
+  "versionName": "1.1.49",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.49/DynasTV-1.1.49.apk",
+  "sha256": "64df214d61f3935293d0a2a4f4d2dcb8179467cd2c7d7259559fd6963ce377ac",
+  "notes": "DynasTV v1.1.49: PIN-gated library improvements, Mature anime catalog fix, Play From Beginning player control, and segmented chapter markers."
 }
