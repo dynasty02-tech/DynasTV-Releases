@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "1.1.44",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.44/DynasTV-1.1.44.apk",
-  "sha256": "e169e6efe5cb295f097ca6f57ad9312e29da4419ebc3fffb8f946a62b5095d93",
-  "notes": "DynasTV v1.1.44: Fixed the TV sign-in QR code so scanning opens the sign-in page reliably, and legal and policy documents now scroll smoothly with the TV remote Up and Down buttons."
+  "versionCode": 47,
+  "versionName": "1.1.45",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.45/DynasTV-1.1.45.apk",
+  "sha256": "0ce8ded73f4397efb079bc0047e05205cf3eb957a0629b730b511423d3f7023e",
+  "notes": "DynasTV v1.1.45: Added Stream Grid and Emerald Live TV layouts, direct Live TV CC toggle, animated Live TV buffer screen, Hardware Performance Mode (Auto/High/Lite) with Quick-Zap Last-5, revamped Cast and Miracast screen with optional takeover casting, polished Choose a Source (auto-select off by default), app-wide D-pad boundary and back-navigation scroll/focus restoration, sign-in keyboard and pre-login update fixes, updated plan pricing and 8-device Ultimate tier, promo codes, Manage Billing QR, and FAQ."
 }
