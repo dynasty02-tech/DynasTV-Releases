@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "1.1.49",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.49/DynasTV-1.1.49.apk",
-  "sha256": "64df214d61f3935293d0a2a4f4d2dcb8179467cd2c7d7259559fd6963ce377ac",
-  "notes": "DynasTV v1.1.49: PIN-gated library improvements, Mature anime catalog fix, Play From Beginning player control, and segmented chapter markers."
+  "versionCode": 52,
+  "versionName": "1.1.50",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.50/DynasTV-1.1.50.apk",
+  "sha256": "40ec0b737d1077dfcf13c30bcabefbb8ae5d59b270664cb93a3f94e7e0dd50ad",
+  "notes": "DynasTV v1.1.50: Home card video fix for all devices, DynasTV Neon default theme, PlayStation-style navigation sound archive and Settings General polish, Source Picker neon badges and last-source memory, license screen add-on card, and PIN-gated library layout, source controls, and privacy improvements."
 }
