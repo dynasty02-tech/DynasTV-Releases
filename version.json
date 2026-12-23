@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "1.1.53",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.53/DynasTV-1.1.53.apk",
-  "sha256": "a7d2aef26684727f7e0d29f17af07a036a3e4af0fd3740c685b3c673cec41aa6",
-  "notes": "DynasTV v1.1.53: Full selectable layout readability and spacing rework, ranked Anime and Cinema shelves, in-player Switch Source at current timestamp, Skip Intro and 10-second Up Next countdown, Voice Search and local Phone-to-TV QR Search, Settings and billing cleanup, polished Miracast casting, and PIN-gated library filter, session resume, and 1-minute grace-lock improvements."
+  "versionCode": 56,
+  "versionName": "1.1.54",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.54/DynasTV-1.1.54.apk",
+  "sha256": "7a959d21145f7879a257b8a81f7046ab86eed6fd4bd462ac5f2fdbcdbd267e05",
+  "notes": "DynasTV v1.1.54: Live TV 7-pill floating source bar, grouped multi-source sports and event cards, Last Channel flip, fullscreen channel surfing, Recent Channels, automatic backup failover, Live Preview layout, Home 7-day weather strip, full Live TV color theme support, solid black paywall, English anime titles, multi-season series grouping, Surprise Me shuffle, subscription pause and grace banner, and PIN-gated library improvements."
 }
