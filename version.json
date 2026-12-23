@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "1.1.52",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.52/DynasTV-1.1.52.apk",
-  "sha256": "4420af32ae2d9bd8a5f43331a212d28cc3aaeec575128839b4109763feaa9f7e",
-  "notes": "DynasTV v1.1.52: Seamless dark header and canvas, hold-OK Play/Pause restart, verified media dead-link scanner and auto-hide on playback errors, Live TV Scan Dead Links and Hide Dead Links controls, and PIN-gated library polish with category picker, expanded fast sources, and uncapped pagination."
+  "versionCode": 55,
+  "versionName": "1.1.53",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.53/DynasTV-1.1.53.apk",
+  "sha256": "a7d2aef26684727f7e0d29f17af07a036a3e4af0fd3740c685b3c673cec41aa6",
+  "notes": "DynasTV v1.1.53: Full selectable layout readability and spacing rework, ranked Anime and Cinema shelves, in-player Switch Source at current timestamp, Skip Intro and 10-second Up Next countdown, Voice Search and local Phone-to-TV QR Search, Settings and billing cleanup, polished Miracast casting, and PIN-gated library filter, session resume, and 1-minute grace-lock improvements."
 }
