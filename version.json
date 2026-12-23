@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "1.1.55",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.55/DynasTV-1.1.55.apk",
-  "sha256": "e4eeae0d719a9c9fb3e94a25c65f2ff1ab8140c94bfed505416c60e4a204477b",
-  "notes": "DynasTV v1.1.55: Cloud service setup guide and Settings updates with recommended providers, ready-to-paste API key fields and sign-up QR codes, a File Type sort option and file format badges in the Select Source picker, and updated Terms, Privacy, and Refund policies."
+  "versionCode": 58,
+  "versionName": "1.1.56",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.56/DynasTV-1.1.56.apk",
+  "sha256": "b0239ed91c4675bdbdf3f64d9d4d94ac525bf61e1509863d7bdaa3e92661b4ba",
+  "notes": "DynasTV v1.1.56: Faster Live TV startup with United States channels loaded first and other countries available on demand, real hardware-tuned Device Optimization profiles across Fire TV Stick, NVIDIA Shield, Android TV, phones and tablets, upgraded Select Source File Type sorting with group headers and illuminated format badges, updated Terms, Privacy and Refund policies, and restored v1.1.54 Cloud Services screens."
 }
