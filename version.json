@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "1.1.51",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.51/DynasTV-1.1.51.apk",
-  "sha256": "3fc035001a2837f925bfd69ed7976d00ae91345b3a1e5cdbaf961a7fef845c89",
-  "notes": "DynasTV v1.1.51: Seamless dark headers, pure black Anime and Cinema surfaces, synopsis readability shadows, Season 1 card collapse, uniform Genres grids, Velvet Pop default navigation sound, upgraded ClockChip, Settings and Billing QR layout polish, Setup Wizard VPN card, mobile Google Sign-In fix, Device-Limit screen, prepaid multi-month add-on and Admin Panel upgrades, PIN-gated library layout, source, filtering, and privacy upgrades, plus VOD and Live player playback polish."
+  "versionCode": 54,
+  "versionName": "1.1.52",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.52/DynasTV-1.1.52.apk",
+  "sha256": "4420af32ae2d9bd8a5f43331a212d28cc3aaeec575128839b4109763feaa9f7e",
+  "notes": "DynasTV v1.1.52: Seamless dark header and canvas, hold-OK Play/Pause restart, verified media dead-link scanner and auto-hide on playback errors, Live TV Scan Dead Links and Hide Dead Links controls, and PIN-gated library polish with category picker, expanded fast sources, and uncapped pagination."
 }
