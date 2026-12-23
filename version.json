@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "1.1.50",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.50/DynasTV-1.1.50.apk",
-  "sha256": "40ec0b737d1077dfcf13c30bcabefbb8ae5d59b270664cb93a3f94e7e0dd50ad",
-  "notes": "DynasTV v1.1.50: Home card video fix for all devices, DynasTV Neon default theme, PlayStation-style navigation sound archive and Settings General polish, Source Picker neon badges and last-source memory, license screen add-on card, and PIN-gated library layout, source controls, and privacy improvements."
+  "versionCode": 53,
+  "versionName": "1.1.51",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.51/DynasTV-1.1.51.apk",
+  "sha256": "3fc035001a2837f925bfd69ed7976d00ae91345b3a1e5cdbaf961a7fef845c89",
+  "notes": "DynasTV v1.1.51: Seamless dark headers, pure black Anime and Cinema surfaces, synopsis readability shadows, Season 1 card collapse, uniform Genres grids, Velvet Pop default navigation sound, upgraded ClockChip, Settings and Billing QR layout polish, Setup Wizard VPN card, mobile Google Sign-In fix, Device-Limit screen, prepaid multi-month add-on and Admin Panel upgrades, PIN-gated library layout, source, filtering, and privacy upgrades, plus VOD and Live player playback polish."
 }
