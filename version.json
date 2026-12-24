@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "1.1.63",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.63/DynasTV-1.1.63.apk",
-  "sha256": "39eaf2791932d811084095a51878b3ebecf9d621082a4b9f907b2cb745608836",
-  "notes": "Edge-to-edge full-screen hero artwork with blended top controls, app-wide upper-right VPN status indicator dot, fixed hero backdrop focus sync, unified Watchlist shelves, Cinema genre Movies and TV Shows toggle, upgraded Anime genre drill-down and card sizing, English-first trailers app-wide, startup Who's Watching profile picker, strict Kids Profile filtering, fast Cinema batch cache checks with long-press Sort modal and uncached Magnet VPN warning, background broken-stream diagnostics logging, one-time 24-Hour and 3-Day free trials, separated payment rails with Pending status and native in-app payment help, and updated configuration defaults."
+  "versionCode": 66,
+  "versionName": "1.1.64",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.64/DynasTV-1.1.64.apk",
+  "sha256": "a78053a311b0ca9231bc9f61c022d4d9b33afc2ea15fd98b1a77ae68715bb890",
+  "notes": "Clear one-time pass and auto-renew billing copy with a single dynamic Pay button, Stripe QR checkout that unlocks automatically once payment is confirmed, managed cloud stream access without personal keys, stable device slots across repeated sign-ins, Back from Home returns to Who's Watching, per-profile watchlists and progress, a single Active profile badge, first-time profile creation prompt, Kids Profile home with Cartoons & Anime and Movies plus automatic Kids playback, Anime kept in its dedicated section, unlimited scrolling 10 items at a time, low-memory device stability tuning, safer focus handling, and PIN-gated library stability improvements."
 }
