@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "1.1.59",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.59/DynasTV-1.1.59.apk",
-  "sha256": "e3b8d79c42efc40c44d2d8559eabdbe66b5afb7477afe3bf2552cbc3d77cad48",
-  "notes": "DynasTV v1.1.59: Full universal APK build with playback link-selection crash hardening, refreshed Obsidian Glass app launcher icon, tight frosted-obsidian main menu rail with borderless logo focus glow and one-time Weather default-off migration, full-bleed non-jumping Cinema and Anime Browse layout, full-screen Genre detail grids without top hero clutter, Dynasty Neon TV Guide with separated Categories and TV Channels cards, TV Guide button in the Live TV top bar, strict Live TV Autoplay Off enforcement, streamlined Storage Breakdown with one-tap Clear Cache and automatic update APK cleanup in Downloads, and automatic crash reporting with Owner Admin upgrades."
+  "versionCode": 62,
+  "versionName": "1.1.60",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.60/DynasTV-1.1.60.apk",
+  "sha256": "77cd5226b44025caa65ddf7469e184c6acfcc53746092e58719720f9b8fc0434",
+  "notes": "Live TV Network selector with 13 verified free live TV feeds, dynamic per-network categories, enhanced stream ranking, and smoother Autoplay toggle D-pad navigation. New Network filter dropdowns across Cinema (15 streaming platforms) and Anime (Series and Movies), plus a refreshed Dynasty Neon default Anime layout with full-bleed artwork and unlimited scrolling. Branded dynastv.com Google Sign-In on Android and TV QR activation, plus a session prompt to help new accounts connect a cloud media service. Compact Source Selection screen fitting 4 to 6 stream rows at once on TV with an inline Subbed/Dubbed toggle, cleaner playback overlay controls, Dynasty Neon gradient seekbar and Loading indicator, top-right finish time, active-only audio mode badge, and reliable Back navigation to your exact previous screen."
 }
