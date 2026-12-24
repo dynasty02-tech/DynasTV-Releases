@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "1.1.62",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.62/DynasTV-1.1.62.apk",
-  "sha256": "5fe48d6b2db2d23bf25703231c38f0945e40656f16d4993df6b2edc90a13729d",
-  "notes": "Redesigned DynasTV License screen with 1, 6, and 12 month pricing across all tiers, bottom Skip for now button, unified Promo Code entry, split free trial flows, and expanded manual payment QR options. Added branded Device Limit Reached screen with Watch Here Instead handoff, streamlined Setup Wizard with TV overscan safe margins and Test Connection verification, Top 3 VPNs and Storage Cache Limit controls in Settings, Live TV Pinned Favorites, app-wide poster title-height lock to eliminate D-pad row jumping, 5-column Anime Genres grid, removal of Fan Favorites rows, and discreet PIN-gated library improvements."
+  "versionCode": 65,
+  "versionName": "1.1.63",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.63/DynasTV-1.1.63.apk",
+  "sha256": "39eaf2791932d811084095a51878b3ebecf9d621082a4b9f907b2cb745608836",
+  "notes": "Edge-to-edge full-screen hero artwork with blended top controls, app-wide upper-right VPN status indicator dot, fixed hero backdrop focus sync, unified Watchlist shelves, Cinema genre Movies and TV Shows toggle, upgraded Anime genre drill-down and card sizing, English-first trailers app-wide, startup Who's Watching profile picker, strict Kids Profile filtering, fast Cinema batch cache checks with long-press Sort modal and uncached Magnet VPN warning, background broken-stream diagnostics logging, one-time 24-Hour and 3-Day free trials, separated payment rails with Pending status and native in-app payment help, and updated configuration defaults."
 }
