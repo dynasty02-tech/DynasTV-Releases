@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "1.1.60",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.60/DynasTV-1.1.60.apk",
-  "sha256": "77cd5226b44025caa65ddf7469e184c6acfcc53746092e58719720f9b8fc0434",
-  "notes": "Live TV Network selector with 13 verified free live TV feeds, dynamic per-network categories, enhanced stream ranking, and smoother Autoplay toggle D-pad navigation. New Network filter dropdowns across Cinema (15 streaming platforms) and Anime (Series and Movies), plus a refreshed Dynasty Neon default Anime layout with full-bleed artwork and unlimited scrolling. Branded dynastv.com Google Sign-In on Android and TV QR activation, plus a session prompt to help new accounts connect a cloud media service. Compact Source Selection screen fitting 4 to 6 stream rows at once on TV with an inline Subbed/Dubbed toggle, cleaner playback overlay controls, Dynasty Neon gradient seekbar and Loading indicator, top-right finish time, active-only audio mode badge, and reliable Back navigation to your exact previous screen."
+  "versionCode": 63,
+  "versionName": "1.1.61",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.61/DynasTV-1.1.61.apk",
+  "sha256": "8dd313798294b1c91fd32e4fa9b08dd341cb6a6459a10671c27bf68ad61f2ecd",
+  "notes": "Hybrid Managed Cloud and Bring-Your-Own Cloud plans with a live-swap With Cloud (Easiest Setup) / Without Cloud toggle and 48-hour trial code redemption on the DynasTV License screen. Redesigned Dynasty Neon Terms and Privacy gate with updated Terms of Service Sections 1 and 2. Strict single-modal startup flow with automatic Setup Wizard routing for unconfigured accounts, smart cloud-mode branching, compact 1080p TV spacing with a single affiliate disclosure, a visible Run Setup Wizard button in Settings, removal of redundant standalone cloud popups, cleaner Manage Subscription and Support controls with discreet PIN-gated library improvements, and clearer Inactive Feeds labels in Live TV."
 }
