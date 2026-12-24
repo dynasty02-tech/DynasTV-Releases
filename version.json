@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "1.1.57",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.57/DynasTV-1.1.57.apk",
-  "sha256": "1cda3e8d724a2661f3aebc66451c5abd4120fbdb522b235cc450c4f744cfcd6f",
-  "notes": "DynasTV v1.1.57: Automatic old-APK cleanup and 150 MB update free-space guard, upgraded Settings > Storage with breakdown bar, D-pad File Browser and one-tap Optimize App, instant offline startup cache for Home and US Live TV, automatic player stream failover, 13.3% smaller ARM-only R8 universal APK (43.34 MB), Live TV Last Channel and Hide Dead controls, and one-tap anonymized Diagnostics / Report Broken Stream."
+  "versionCode": 60,
+  "versionName": "1.1.58",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.58/DynasTV-1.1.58.apk",
+  "sha256": "cee1bfe4171a43e67179b278641df93e61a60dbdec1c0591b9aca5c0e22c30b0",
+  "notes": "DynasTV v1.1.58: App-wide playback crash hardening, unlimited 10-at-a-time scrolling with fixed-height anti-jump rows and unified Browse layout parity, true Back button navigation history, compact toggleable multi-source ratings, TiviMate Compact default Live TV layout with Dynasty Neon styling, Live TV Autoplay default off, read-only VPN awareness, Home Weather off by default with Fahrenheit/Celsius toggle, frosted obsidian main menu rail polish, and ARM-only R8 universal APK (43.35 MB)."
 }
