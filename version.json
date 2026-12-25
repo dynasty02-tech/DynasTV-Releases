@@ -1,7 +1,7 @@
 {
-  "versionCode": 73,
-  "versionName": "1.1.71",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.71/DynasTV-1.1.71.apk",
-  "sha256": "d1535d28cb7485cc4518e099f882f85a5bc26241fa630af5ca18c0ae6fe69bd2",
-  "notes": "DynasTV v1.1.71: Kids Profile Cartoons now shows a dedicated Western cartoons library with no Anime, Kids Profile Cartoons and Kids Movies have improved remote navigation and focus highlights, and Kids Search opens a kid-safe search."
+  "versionCode": 74,
+  "versionName": "1.1.72",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.72/DynasTV-1.1.72.apk",
+  "sha256": "0331bc55d37463716047de0070f10c22632a6c2bb74d32c321e9ccfd266b886e",
+  "notes": "DynasTV v1.1.72: Manage Subscription opens without closing, support tickets show two-way replies, Settings Device scrolling stays in place, Kids Profile Cartoons playback is more reliable, Kids Movies has a dedicated family catalog, Kids Cartoons and Kids Movies use a two-row layout with centered voice search, PIN entry submits on the last digit, Owner Admin adds a Free Trials tab, and Kids Profile playback uses a simplified overlay."
 }
