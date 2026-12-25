@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "1.1.70",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.70/DynasTV-1.1.70.apk",
-  "sha256": "1df1cf90627e068a8c8d8c9496d74cf6f5cec6625837d4cb92c2594211dbf4e4",
-  "notes": "DynasTV v1.1.70: smoother cloud stream preparation with automatic retry and a buffering indicator, longer stream check timeouts, and PIN-gated library access gating so the PIN-gated library stays locked during every Free Trial."
+  "versionCode": 73,
+  "versionName": "1.1.71",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.71/DynasTV-1.1.71.apk",
+  "sha256": "d1535d28cb7485cc4518e099f882f85a5bc26241fa630af5ca18c0ae6fe69bd2",
+  "notes": "DynasTV v1.1.71: Kids Profile Cartoons now shows a dedicated Western cartoons library with no Anime, Kids Profile Cartoons and Kids Movies have improved remote navigation and focus highlights, and Kids Search opens a kid-safe search."
 }
