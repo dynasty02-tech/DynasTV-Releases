@@ -1,7 +1,7 @@
 {
-  "versionCode": 71,
-  "versionName": "1.1.69",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.69/DynasTV-1.1.69.apk",
-  "sha256": "99d9006e3a6cbffe700e8809caf1e6b13276b4659b2bfe6728ab9badf2a2e0c0",
-  "notes": "DynasTV v1.1.69: redesigned single-screen license picker with All-In-One and Player Only (BYO) plans, Kids Profile Cartoons and Kids Movie Club overhaul with real poster artwork and instant 4-digit Parent Exit PIN, hardened mid-load D-pad focus stability, Anime Browse and Top 10 cleanup, scroll-to-top detail screens, cleaner playback error dialog, accurate account tier labels, automatic session refresh, and PIN-gated library improvements."
+  "versionCode": 72,
+  "versionName": "1.1.70",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.70/DynasTV-1.1.70.apk",
+  "sha256": "1df1cf90627e068a8c8d8c9496d74cf6f5cec6625837d4cb92c2594211dbf4e4",
+  "notes": "DynasTV v1.1.70: smoother cloud stream preparation with automatic retry and a buffering indicator, longer stream check timeouts, and PIN-gated library access gating so the PIN-gated library stays locked during every Free Trial."
 }
