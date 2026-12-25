@@ -1,7 +1,7 @@
 {
-  "versionCode": 74,
-  "versionName": "1.1.72",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.72/DynasTV-1.1.72.apk",
-  "sha256": "0331bc55d37463716047de0070f10c22632a6c2bb74d32c321e9ccfd266b886e",
-  "notes": "DynasTV v1.1.72: Manage Subscription opens without closing, support tickets show two-way replies, Settings Device scrolling stays in place, Kids Profile Cartoons playback is more reliable, Kids Movies has a dedicated family catalog, Kids Cartoons and Kids Movies use a two-row layout with centered voice search, PIN entry submits on the last digit, Owner Admin adds a Free Trials tab, and Kids Profile playback uses a simplified overlay."
+  "versionCode": 75,
+  "versionName": "1.1.73",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.73/DynasTV-1.1.73.apk",
+  "sha256": "1e4223baabc197e419e0a06030714c923af1a4b3d51fac4bb66e19ebd581586c",
+  "notes": "DynasTV v1.1.73: 3-day free trials for both cloud options, Kids profiles skip the HDR prompt and start with English audio and English subtitles when available, loading text no longer names the cloud provider, Kids Cartoons and Kids Movies navigation, search, and category rows are more reliable, Kids profiles can choose a source, the source picker adds quality, cached, audio, and sort filters with clearer badges and stays stable while filters change, Cinema network, year, and sort filters show matching titles, poster cards drop repeated titles when artwork is present, holiday rows are added for Cinema and Kids, and layout spacing and focus rings are more consistent."
 }
