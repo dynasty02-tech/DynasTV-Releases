@@ -1,7 +1,7 @@
 {
-  "versionCode": 67,
-  "versionName": "1.1.65",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.65/DynasTV-1.1.65.apk",
-  "sha256": "f316c38096f4f712af9eefa08004464980d91ae48757e8b1b5303035877d28a3",
-  "notes": "Unified Cinema and Anime layout library synced across Movies, TV Shows, and Anime, distinct Top 10 Today, Top 250, Most Popular, and Top Rated catalog feeds, dedicated 2-card Kids Home with opt-in Kids exit PIN protection, Cloud Services permanently visible in Settings for all accounts, Focus Click Sound removed, compact Owner Admin Users & Devices TV layout, improved TorBox cached-file instant playback, single Active profile badge and per-profile storage isolation, safer focus handling, low-RAM image cache trimming, and disabled Android auto-backup."
+  "versionCode": 68,
+  "versionName": "1.1.66",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.66/DynasTV-1.1.66.apk",
+  "sha256": "6e36613b31f062884c1e6bbeffea370c268bfbd2d0562021b5cba5796b326964",
+  "notes": "Cloud Services cached link detection and cached stream playback improvements, and a Home screen main menu focus fix."
 }
