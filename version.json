@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "1.1.67",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.67/DynasTV-1.1.67.apk",
-  "sha256": "c2fc9a4e7b6831ba13272ce058ba47740cf354f953ac863eb338a0cedc101f50",
-  "notes": "Owner Admin Panel Revoke / Un-revoke toggle and separate Refund button, faster cached link detection, cached sources show only the Cached badge and play instantly, a single confirmation for uncached magnets, and Cloud Services access kept after restart."
+  "versionCode": 70,
+  "versionName": "1.1.68",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.68/DynasTV-1.1.68.apk",
+  "sha256": "abc5788e4341750ed9e62214e9b7f7a1233863fc5353532b4ec7e9ce47063a8c",
+  "notes": "DynasTV v1.1.68: redesigned Anime and Cinema series detail screens with full multi-season support, upgraded source filter bar with long-press menus and file-type badges, mobile tap-to-open player controls, dedicated Kids Profile layouts with safe search and optional Parent Exit PIN, smooth rounded poster corners app-wide, and improved billing support tickets with persistent pending status and instant Check Status refresh."
 }
