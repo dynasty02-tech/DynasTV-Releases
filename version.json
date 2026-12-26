@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "1.1.81",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.81/DynasTV-1.1.81.apk",
-  "sha256": "fe1416075247c447826c86fbe83fa0c77fa851f5b1b8355cf9bfc258411c8318",
-  "notes": "DynasTV v1.1.81: Kids full playback screen and pause settings; smooth poster-to-poster Left/Right D-pad navigation across Kids, Anime, and Cinema; Smart Search across Cinema, Anime, and Kids; unexpired free trials allowed straight into Main Menu; Coil memory-cache fix; Owner Admin Crash Logs polish, dynamic cloud/BYO tier limits, duplicate Sources tab removed, and accurate multi-month approval parsing; PIN-gated library source health refresh."
+  "versionCode": 84,
+  "versionName": "1.1.82",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.82/DynasTV-1.1.82.apk",
+  "sha256": "bbc417a5940a688211d2a9e210cd7532244419f9a4df27d38bcbb62d56094d88",
+  "notes": "DynasTV v1.1.82: PIN-gated library performance and low-memory device optimizations; single-grid catalog layout matching On Demand with 10-item infinite scroll; faster startup with duplicate loader and blocking wait removed; automatic low-memory mode for devices under 2 GB RAM; short in-memory cache for quick re-entry; PIN-gated library source health refresh."
 }
