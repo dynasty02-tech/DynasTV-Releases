@@ -1,7 +1,7 @@
 {
-  "versionCode": 81,
-  "versionName": "1.1.79",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.79/DynasTV-1.1.79.apk",
-  "sha256": "660a4fcffd3d6eae289bca80330d734dc0817f71be20533401291288c42a3739",
-  "notes": "DynasTV v1.1.79: Distinct Anime season and year filters; one-step Back from Playback to Details to Poster Grid to Main Menu; unified section-isolated Watchlist; mobile menu drawer instead of bottom tabs; Player Only auto-renew on by default; VPN choice and Skip for now polish; pending payment review and admin grant confirmation; server subscription refresh; shared source picker focus safety; Kids shelf polish; Live TV layout and dead-link scan; PIN-gated library improvements."
+  "versionCode": 82,
+  "versionName": "1.1.80",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.80/DynasTV-1.1.80.apk",
+  "sha256": "ff27d0b4f6e4f6ae45cc0dc3f09d30ee34c0728ebc168d6ff62c40267c122b76",
+  "notes": "DynasTV v1.1.80: Admin pending-payment review and action history fixes; Manage Subscription and checkout stay open while active; PIN-gated library navigation, search, and source-scan reliability; Kids and Cinema Watchlist reliability; persistent Live TV Restore Hidden; Zelle-first single-QR payment modal polish; TV Source Picker long-press actions."
 }
