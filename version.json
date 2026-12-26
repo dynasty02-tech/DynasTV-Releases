@@ -1,7 +1,7 @@
 {
-  "versionCode": 80,
-  "versionName": "1.1.78",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.78/DynasTV-1.1.78.apk",
-  "sha256": "4bd7ecc5bdb9d127a1f294a3be670d45cc2647cc78c7a9265ed95ef9d61f5549",
-  "notes": "DynasTV v1.1.78: Fixed paywall Back and Skip loop; moved Skip for now and compact Promo Code pill into the top-right license header; added one-click Remove an Active Device escape hatch from the device limit banner; centered full-size Stripe Checkout QR modal with 2-second polling; single-QR manual payment selector with enhanced privacy; increased Player Only (BYO) active device limits to 3, 6, and 12; polished Choose Your VPN screen with side-by-side glass cards and status pill; improved PIN-gated library setup and discoverability in the navigation menu; and updated the login screen with Start Free Trial, tighter mobile spacing, password show/hide toggle, and Forgot password?."
+  "versionCode": 81,
+  "versionName": "1.1.79",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.79/DynasTV-1.1.79.apk",
+  "sha256": "660a4fcffd3d6eae289bca80330d734dc0817f71be20533401291288c42a3739",
+  "notes": "DynasTV v1.1.79: Distinct Anime season and year filters; one-step Back from Playback to Details to Poster Grid to Main Menu; unified section-isolated Watchlist; mobile menu drawer instead of bottom tabs; Player Only auto-renew on by default; VPN choice and Skip for now polish; pending payment review and admin grant confirmation; server subscription refresh; shared source picker focus safety; Kids shelf polish; Live TV layout and dead-link scan; PIN-gated library improvements."
 }
