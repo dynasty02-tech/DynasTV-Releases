@@ -1,7 +1,7 @@
 {
-  "versionCode": 76,
-  "versionName": "1.1.74",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.74/DynasTV-1.1.74.apk",
-  "sha256": "bd673d04cb357e9057f167e1854907ba9d4a5e89f2e8b45d78637d1cc6fa57fb",
-  "notes": "DynasTV v1.1.74: Merged Display and Themes into a single Display & Themes tab with unified layout sync and restart persistence, reorganized Settings with a standalone Profiles tab under Accounts and a Profiles shortcut in the navigation rail, polished Settings General with compact Navigation Sounds, Startup options, and a 12-hour or 24-hour clock toggle, cleaned up the Source Picker into one compact filter row with unified sorting and cleaner stream cards, removed the automatic top chapter banner during video playback, added clear air-date handling for upcoming episodes, enforced section-isolated Watchlists and strict one-step Back navigation app-wide, improved Anime hero alignment and D-pad focus across all layouts, optimized Live TV category switching and local timezone schedule formatting, fixed nested scroll and focus crashes with improved crash telemetry, redesigned the Support modal, and delivered PIN-gated library performance, pagination, and thumbnail improvements."
+  "versionCode": 77,
+  "versionName": "1.1.75",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.75/DynasTV-1.1.75.apk",
+  "sha256": "4d6e70cd9c028ab3c332535373a78be5d43467356813131b69ecc1a0abbadc3b",
+  "notes": "DynasTV v1.1.75: Hardened the in-app updater and APK installer for Android 14, 15, and 16 with internal update cache storage, safer permission handling, and resilient downloads; added smooth touch tapping and horizontal scrubbing on the mobile On Demand player seek bar; improved the landscape Live TV player drawer with scrollable layout padding, monogram channel logo fallbacks, cleaner quality and category metadata, a close button, and tap-outside dismiss; polished mobile Live TV channel headers, Favorites labeling, clean channel subtitles, and 24/7 network badges; added dynamic seasonal and yearly Anime filters with 10-item infinite scrolling plus direct Browse and Genres shortcuts on both Anime and Cinema; standardized capsule pill sizing across mobile and TV headers; and eliminated redundant shelf duplication when sorting or browsing discovery rows."
 }
