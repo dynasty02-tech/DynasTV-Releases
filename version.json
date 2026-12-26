@@ -1,7 +1,7 @@
 {
-  "versionCode": 78,
-  "versionName": "1.1.76",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.76/DynasTV-1.1.76.apk",
-  "sha256": "fce7f2e03dca725fff40149d0d60d1e04bddaf5e2dd8bf1fa8c1f05e83e67688",
-  "notes": "DynasTV v1.1.76: Added a Switch Account button to the license screen header and made the Back button close open payment dialogs or exit cleanly instead of staying stuck; fixed remote focus on the Zelle / Cash App payment buttons so the payment QR dialog opens, fits TV screens, and closes with Back; made the Promo Code field taller with centered text so the placeholder and typed code are fully visible; and removed the large empty gap in Player Only (BYO) mode plus the extra Choose button on each plan card so all three plan cards and their payment buttons fit on screen."
+  "versionCode": 79,
+  "versionName": "1.1.77",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.77/DynasTV-1.1.77.apk",
+  "sha256": "f5a313bed61b4127366587734091ad8fa054b05ec247d3af1399423827e1eb32",
+  "notes": "DynasTV v1.1.77: Consistent network-matched shelves and instant Hero updates on network switch; In Theaters, New in HD, and split Continue Watching shelves; Anime and Cinema category filter fixes including Last Season math and All shelf reset; richer Title Details with IMDb and TMDB ratings, English-first Trailers & Clips, Viewers Also Liked, and Similar Titles; smarter Source Picker with live counter, MB/s speed, and slide-in Source Action Drawer (BYO-only Download); Dynasty Neon Preparing Stream modal, 250ms hero crossfades, and 1.05x TV focus scale; phone-only 5-tab bottom navigation with mobile drawer menu button and one-time tooltip; compact Mobile Live TV with sticky 16:9 mini-player and live progress bars; PIN-gated library layout and usability improvements; and app-wide screenshot and screen-recording support."
 }
