@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "1.1.75",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.75/DynasTV-1.1.75.apk",
-  "sha256": "4d6e70cd9c028ab3c332535373a78be5d43467356813131b69ecc1a0abbadc3b",
-  "notes": "DynasTV v1.1.75: Hardened the in-app updater and APK installer for Android 14, 15, and 16 with internal update cache storage, safer permission handling, and resilient downloads; added smooth touch tapping and horizontal scrubbing on the mobile On Demand player seek bar; improved the landscape Live TV player drawer with scrollable layout padding, monogram channel logo fallbacks, cleaner quality and category metadata, a close button, and tap-outside dismiss; polished mobile Live TV channel headers, Favorites labeling, clean channel subtitles, and 24/7 network badges; added dynamic seasonal and yearly Anime filters with 10-item infinite scrolling plus direct Browse and Genres shortcuts on both Anime and Cinema; standardized capsule pill sizing across mobile and TV headers; and eliminated redundant shelf duplication when sorting or browsing discovery rows."
+  "versionCode": 78,
+  "versionName": "1.1.76",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.76/DynasTV-1.1.76.apk",
+  "sha256": "fce7f2e03dca725fff40149d0d60d1e04bddaf5e2dd8bf1fa8c1f05e83e67688",
+  "notes": "DynasTV v1.1.76: Added a Switch Account button to the license screen header and made the Back button close open payment dialogs or exit cleanly instead of staying stuck; fixed remote focus on the Zelle / Cash App payment buttons so the payment QR dialog opens, fits TV screens, and closes with Back; made the Promo Code field taller with centered text so the placeholder and typed code are fully visible; and removed the large empty gap in Player Only (BYO) mode plus the extra Choose button on each plan card so all three plan cards and their payment buttons fit on screen."
 }
