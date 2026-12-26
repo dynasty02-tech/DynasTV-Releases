@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "1.1.77",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.77/DynasTV-1.1.77.apk",
-  "sha256": "f5a313bed61b4127366587734091ad8fa054b05ec247d3af1399423827e1eb32",
-  "notes": "DynasTV v1.1.77: Consistent network-matched shelves and instant Hero updates on network switch; In Theaters, New in HD, and split Continue Watching shelves; Anime and Cinema category filter fixes including Last Season math and All shelf reset; richer Title Details with IMDb and TMDB ratings, English-first Trailers & Clips, Viewers Also Liked, and Similar Titles; smarter Source Picker with live counter, MB/s speed, and slide-in Source Action Drawer (BYO-only Download); Dynasty Neon Preparing Stream modal, 250ms hero crossfades, and 1.05x TV focus scale; phone-only 5-tab bottom navigation with mobile drawer menu button and one-time tooltip; compact Mobile Live TV with sticky 16:9 mini-player and live progress bars; PIN-gated library layout and usability improvements; and app-wide screenshot and screen-recording support."
+  "versionCode": 80,
+  "versionName": "1.1.78",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.78/DynasTV-1.1.78.apk",
+  "sha256": "4bd7ecc5bdb9d127a1f294a3be670d45cc2647cc78c7a9265ed95ef9d61f5549",
+  "notes": "DynasTV v1.1.78: Fixed paywall Back and Skip loop; moved Skip for now and compact Promo Code pill into the top-right license header; added one-click Remove an Active Device escape hatch from the device limit banner; centered full-size Stripe Checkout QR modal with 2-second polling; single-QR manual payment selector with enhanced privacy; increased Player Only (BYO) active device limits to 3, 6, and 12; polished Choose Your VPN screen with side-by-side glass cards and status pill; improved PIN-gated library setup and discoverability in the navigation menu; and updated the login screen with Start Free Trial, tighter mobile spacing, password show/hide toggle, and Forgot password?."
 }
