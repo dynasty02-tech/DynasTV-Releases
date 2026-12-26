@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "1.1.73",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.73/DynasTV-1.1.73.apk",
-  "sha256": "1e4223baabc197e419e0a06030714c923af1a4b3d51fac4bb66e19ebd581586c",
-  "notes": "DynasTV v1.1.73: 3-day free trials for both cloud options, Kids profiles skip the HDR prompt and start with English audio and English subtitles when available, loading text no longer names the cloud provider, Kids Cartoons and Kids Movies navigation, search, and category rows are more reliable, Kids profiles can choose a source, the source picker adds quality, cached, audio, and sort filters with clearer badges and stays stable while filters change, Cinema network, year, and sort filters show matching titles, poster cards drop repeated titles when artwork is present, holiday rows are added for Cinema and Kids, and layout spacing and focus rings are more consistent."
+  "versionCode": 76,
+  "versionName": "1.1.74",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.74/DynasTV-1.1.74.apk",
+  "sha256": "bd673d04cb357e9057f167e1854907ba9d4a5e89f2e8b45d78637d1cc6fa57fb",
+  "notes": "DynasTV v1.1.74: Merged Display and Themes into a single Display & Themes tab with unified layout sync and restart persistence, reorganized Settings with a standalone Profiles tab under Accounts and a Profiles shortcut in the navigation rail, polished Settings General with compact Navigation Sounds, Startup options, and a 12-hour or 24-hour clock toggle, cleaned up the Source Picker into one compact filter row with unified sorting and cleaner stream cards, removed the automatic top chapter banner during video playback, added clear air-date handling for upcoming episodes, enforced section-isolated Watchlists and strict one-step Back navigation app-wide, improved Anime hero alignment and D-pad focus across all layouts, optimized Live TV category switching and local timezone schedule formatting, fixed nested scroll and focus crashes with improved crash telemetry, redesigned the Support modal, and delivered PIN-gated library performance, pagination, and thumbnail improvements."
 }
