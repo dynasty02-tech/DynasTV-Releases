@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "1.1.88",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.88/DynasTV-1.1.88.apk",
-  "sha256": "18440190bad3c6699682c860bc36703e9bfeec2bcab6607b21f38f3ac93f554c",
-  "notes": "DynasTV v1.1.88: Anime Series and Anime Movies now share the sleek neon-bordered Focused Title Preview hero banner; the preview stays pinned at the top while scrolling on Anime Series, Anime Movies, Anime Genre, and Cinema Genre; PIN-gated library health verification."
+  "versionCode": 91,
+  "versionName": "1.1.89",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.89/DynasTV-1.1.89.apk",
+  "sha256": "6077fe2f2c1f39a427fe406fa81c6b48dfd4ec1865b47609b95bf35c3bc4c6bc",
+  "notes": "DynasTV v1.1.89: Curated category shelf headers across Anime Series, Anime Movies, Cinema Movies, and Cinema TV Shows; post-login entitlement hydration and Profiles navigation fixes; anime title sanitizer; Dynasty Neon mobile login overhaul with 2-stage login intro pack; live channel failover, Inactive Feed Scan, and PIN-gated library resume improvements."
 }
