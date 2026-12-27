@@ -1,7 +1,7 @@
 {
-  "versionCode": 84,
-  "versionName": "1.1.82",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.82/DynasTV-1.1.82.apk",
-  "sha256": "bbc417a5940a688211d2a9e210cd7532244419f9a4df27d38bcbb62d56094d88",
-  "notes": "DynasTV v1.1.82: PIN-gated library performance and low-memory device optimizations; single-grid catalog layout matching On Demand with 10-item infinite scroll; faster startup with duplicate loader and blocking wait removed; automatic low-memory mode for devices under 2 GB RAM; short in-memory cache for quick re-entry; PIN-gated library source health refresh."
+  "versionCode": 85,
+  "versionName": "1.1.83",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.83/DynasTV-1.1.83.apk",
+  "sha256": "e744c878687941d7a6948baa451400d5a92d151caa4a7540785c109c19011fa1",
+  "notes": "DynasTV v1.1.83: Active subscribers now route straight to Home on cold start; multi-source ratings row with RATINGS ON/OFF toggle on Details screens; upgraded TV QR and mobile sign-in screens; lightweight animated loading states; fixed Anime Network filter; cleaner hero banners without Play button; decluttered Source Picker rows and selection-menu filters; improved D-pad focus visibility and scroll-into-view; PIN-gated library source health verified."
 }
