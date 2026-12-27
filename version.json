@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "1.1.90",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.90/DynasTV-1.1.90.apk",
-  "sha256": "5fc7d5e1a2eaa2727e883bae47b552e8f1a7748dea58c14c2bfedcf54af92fc9",
-  "notes": "DynasTV v1.1.90: Fixed post-login and Profiles license screen checks for active accounts; dedicated per-shelf Anime Series and Anime Movies curated catalogs with separate Continue Watching and Watchlist rows; focus indicator improvements; Kids Movies loading and holiday pagination fixes; deterministic TV removal focus restoration and unified Watchlist labels across on-demand and PIN-gated library screens."
+  "versionCode": 93,
+  "versionName": "1.1.91",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.91/DynasTV-1.1.91.apk",
+  "sha256": "88da9d1e8a8dea595414a8d62b8fc47b3351fc72ad170941f9cc4f95739ef9c0",
+  "notes": "DynasTV v1.1.91: Cinema Movies and TV Shows home screens drop the header row and sort and filter bar, with Surprise Me moved into the Cinema navigation menu; new curated shelves for Anime Series, Anime Movies, Cinema Movies and the Kids profile; login shows Ad Free; DynasTV logo lockup on Who's watching, Settings and the exit prompt; subtle main menu logo glow and animated PIN-gated menu border; shelf loading and focus improvements; updated startup logo reveal."
 }
