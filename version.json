@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "1.1.84",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.84/DynasTV-1.1.84.apk",
-  "sha256": "b1d1cd8a1b76754adcb99cc53690c7b30d58e040ae2a9dbd0b04ecf46773124d",
-  "notes": "DynasTV v1.1.84: Unified Dynasty Neon layout for Anime Series and Anime Movies with zero overlap and clean D-pad filter-to-grid navigation; full-screen opaque Smart Search overlay with zero bleed-through across Anime, Cinema, and Kids; TV QR pairing aligned to dynastv.com/tv; PIN-gated library improvements including compact poster cards for saved favorites, instant stream loading overlay with click-lock protection, and live source health verification."
+  "versionCode": 87,
+  "versionName": "1.1.85",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.85/DynasTV-1.1.85.apk",
+  "sha256": "af2ac9ec36a3b401a2913fea5cc81d66727e9d0374f2a2b39bfaa1023a1b9519",
+  "notes": "DynasTV v1.1.85: Source Picker episode headlines, badge row, Audio, Quality, and Sort menus, remembered audio filter, Best Match badge, and resolution colors; Smart Search only inside Anime, Cinema, and Kids Browse; Anime Series and Anime Movies with one clean header and no top or bottom pill rows; Anime Movies catalog loads on open; Dynasty Neon header label removed; high-contrast Kids selection ring; steady Kids and Cartoons rows while moving Left or Right; PIN-gated library health verification."
 }
