@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "1.1.85",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.85/DynasTV-1.1.85.apk",
-  "sha256": "af2ac9ec36a3b401a2913fea5cc81d66727e9d0374f2a2b39bfaa1023a1b9519",
-  "notes": "DynasTV v1.1.85: Source Picker episode headlines, badge row, Audio, Quality, and Sort menus, remembered audio filter, Best Match badge, and resolution colors; Smart Search only inside Anime, Cinema, and Kids Browse; Anime Series and Anime Movies with one clean header and no top or bottom pill rows; Anime Movies catalog loads on open; Dynasty Neon header label removed; high-contrast Kids selection ring; steady Kids and Cartoons rows while moving Left or Right; PIN-gated library health verification."
+  "versionCode": 88,
+  "versionName": "1.1.86",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.86/DynasTV-1.1.86.apk",
+  "sha256": "926c7ea71d7e3861197c3c49ed8de86e8dd5af5ae7d85de2e75d404720bbbc4e",
+  "notes": "DynasTV v1.1.86: Unified Neon Wall layout for Anime Series and Anime Movies with a slim fixed Live Preview Bar and 10-at-a-time infinite scroll; Anime Network metadata caching fix and distinct Dynasty Neon focus selectors across Network modal and Anime Details; TV memory and GPU stability pack with downscaled RGB_565 image loading, 15 to 20 percent TV Coil memory cap, O(1) hero backdrop lookup, scroll-snap fix, and unified Dynasty Neon focus rings; ultra-clean Anime Browse and Cinema Browse with inline Smart Search, Focused Title Preview, and one unclipped poster row; polished Anime and Cinema Genre drill-down screens; PIN-gated library health verification."
 }
