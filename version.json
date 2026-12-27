@@ -1,7 +1,7 @@
 {
-  "versionCode": 88,
-  "versionName": "1.1.86",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.86/DynasTV-1.1.86.apk",
-  "sha256": "926c7ea71d7e3861197c3c49ed8de86e8dd5af5ae7d85de2e75d404720bbbc4e",
-  "notes": "DynasTV v1.1.86: Unified Neon Wall layout for Anime Series and Anime Movies with a slim fixed Live Preview Bar and 10-at-a-time infinite scroll; Anime Network metadata caching fix and distinct Dynasty Neon focus selectors across Network modal and Anime Details; TV memory and GPU stability pack with downscaled RGB_565 image loading, 15 to 20 percent TV Coil memory cap, O(1) hero backdrop lookup, scroll-snap fix, and unified Dynasty Neon focus rings; ultra-clean Anime Browse and Cinema Browse with inline Smart Search, Focused Title Preview, and one unclipped poster row; polished Anime and Cinema Genre drill-down screens; PIN-gated library health verification."
+  "versionCode": 89,
+  "versionName": "1.1.87",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.87/DynasTV-1.1.87.apk",
+  "sha256": "d3a2c57f561f72bb8b808d6013a0d483fd89c1ef8f650be4a71b335cc8f6d547",
+  "notes": "DynasTV v1.1.87: Active Player Only accounts now stay on Profile Select without a blank-screen setup loop; refined License screen layout and bottom add-on banner spacing so the banner, price, and action button fit fully on TV, with the plan explainer aligned beside the plan toggle; PIN-gated library health verification."
 }
