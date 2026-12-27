@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "1.1.83",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.83/DynasTV-1.1.83.apk",
-  "sha256": "e744c878687941d7a6948baa451400d5a92d151caa4a7540785c109c19011fa1",
-  "notes": "DynasTV v1.1.83: Active subscribers now route straight to Home on cold start; multi-source ratings row with RATINGS ON/OFF toggle on Details screens; upgraded TV QR and mobile sign-in screens; lightweight animated loading states; fixed Anime Network filter; cleaner hero banners without Play button; decluttered Source Picker rows and selection-menu filters; improved D-pad focus visibility and scroll-into-view; PIN-gated library source health verified."
+  "versionCode": 86,
+  "versionName": "1.1.84",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.84/DynasTV-1.1.84.apk",
+  "sha256": "b1d1cd8a1b76754adcb99cc53690c7b30d58e040ae2a9dbd0b04ecf46773124d",
+  "notes": "DynasTV v1.1.84: Unified Dynasty Neon layout for Anime Series and Anime Movies with zero overlap and clean D-pad filter-to-grid navigation; full-screen opaque Smart Search overlay with zero bleed-through across Anime, Cinema, and Kids; TV QR pairing aligned to dynastv.com/tv; PIN-gated library improvements including compact poster cards for saved favorites, instant stream loading overlay with click-lock protection, and live source health verification."
 }
