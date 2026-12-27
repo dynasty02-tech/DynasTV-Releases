@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "1.1.89",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.89/DynasTV-1.1.89.apk",
-  "sha256": "6077fe2f2c1f39a427fe406fa81c6b48dfd4ec1865b47609b95bf35c3bc4c6bc",
-  "notes": "DynasTV v1.1.89: Curated category shelf headers across Anime Series, Anime Movies, Cinema Movies, and Cinema TV Shows; post-login entitlement hydration and Profiles navigation fixes; anime title sanitizer; Dynasty Neon mobile login overhaul with 2-stage login intro pack; live channel failover, Inactive Feed Scan, and PIN-gated library resume improvements."
+  "versionCode": 92,
+  "versionName": "1.1.90",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.90/DynasTV-1.1.90.apk",
+  "sha256": "5fc7d5e1a2eaa2727e883bae47b552e8f1a7748dea58c14c2bfedcf54af92fc9",
+  "notes": "DynasTV v1.1.90: Fixed post-login and Profiles license screen checks for active accounts; dedicated per-shelf Anime Series and Anime Movies curated catalogs with separate Continue Watching and Watchlist rows; focus indicator improvements; Kids Movies loading and holiday pagination fixes; deterministic TV removal focus restoration and unified Watchlist labels across on-demand and PIN-gated library screens."
 }
