@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "1.1.87",
-  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.87/DynasTV-1.1.87.apk",
-  "sha256": "d3a2c57f561f72bb8b808d6013a0d483fd89c1ef8f650be4a71b335cc8f6d547",
-  "notes": "DynasTV v1.1.87: Active Player Only accounts now stay on Profile Select without a blank-screen setup loop; refined License screen layout and bottom add-on banner spacing so the banner, price, and action button fit fully on TV, with the plan explainer aligned beside the plan toggle; PIN-gated library health verification."
+  "versionCode": 90,
+  "versionName": "1.1.88",
+  "apkUrl": "https://github.com/dynasty02-tech/DynasTV-Releases/releases/download/v1.1.88/DynasTV-1.1.88.apk",
+  "sha256": "18440190bad3c6699682c860bc36703e9bfeec2bcab6607b21f38f3ac93f554c",
+  "notes": "DynasTV v1.1.88: Anime Series and Anime Movies now share the sleek neon-bordered Focused Title Preview hero banner; the preview stays pinned at the top while scrolling on Anime Series, Anime Movies, Anime Genre, and Cinema Genre; PIN-gated library health verification."
 }
